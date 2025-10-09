@@ -1,5 +1,5 @@
 import logo from "@/assets/logo_final.png";
-import { Phone, Mail } from "lucide-react";
+import { Phone, Mail, Facebook } from "lucide-react";
 
 export const Footer = () => {
   const currentYear = new Date().getFullYear();
@@ -44,6 +44,14 @@ export const Footer = () => {
                 info@sdgenterprise.ca
               </a>
               <p className="opacity-80">Nicolet, QC, Canada</p>
+              <div className="pt-3">
+                <h5 className="font-semibold mb-2">Suivez-nous</h5>
+                <div className="flex gap-3">
+                  <a href="https://www.facebook.com/sdgenterprise" target="_blank" rel="noopener noreferrer" className="opacity-80 hover:opacity-100 transition-opacity">
+                    <Facebook className="h-5 w-5" />
+                  </a>
+                </div>
+              </div>
             </div>
           </div>
         </div>

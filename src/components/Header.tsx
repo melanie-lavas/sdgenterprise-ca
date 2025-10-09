@@ -1,4 +1,4 @@
-import { Phone, Mail } from "lucide-react";
+import { Phone, Mail, Facebook } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import logo from "@/assets/logo_final.png";
 
@@ -45,6 +45,9 @@ export const Header = () => {
             <a href="tel:8193138919" className="flex items-center gap-2 text-sm font-medium hover:text-accent transition-colors">
               <Phone className="h-4 w-4" />
               819-313-8919
+            </a>
+            <a href="https://www.facebook.com/sdgenterprise" target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 text-sm font-medium hover:text-accent transition-colors">
+              <Facebook className="h-4 w-4" />
             </a>
           </div>
           <Button onClick={() => scrollToSection("contact")} variant="default">
