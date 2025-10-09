@@ -46,7 +46,7 @@ export const Header = () => {
               <Phone className="h-4 w-4" />
               819-313-8919
             </a>
-            <a href="https://www.facebook.com/sdgenterprise" target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 text-sm font-medium hover:text-accent transition-colors">
+            <a href="https://www.facebook.com/profile.php?id=61580286795657" target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 text-sm font-medium hover:text-accent transition-colors">
               <Facebook className="h-4 w-4" />
             </a>
           </div>
