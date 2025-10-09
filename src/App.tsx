@@ -12,6 +12,7 @@ import Quotes from "./pages/dashboard/Quotes";
 import Invoices from "./pages/dashboard/Invoices";
 import Services from "./pages/dashboard/Services";
 import EmployeeHandbook from "./pages/dashboard/EmployeeHandbook";
+import ManuelEmployes from "./pages/ManuelEmployes";
 import GazonPage from "./pages/services/GazonPage";
 import DeneigementPage from "./pages/services/DeneigementPage";
 import TailleHaiesPage from "./pages/services/TailleHaiesPage";
@@ -28,6 +29,7 @@ const App = () => (
       <BrowserRouter>
         <Routes>
           <Route path="/" element={<Index />} />
+          <Route path="/manuel" element={<ManuelEmployes />} />
           <Route path="/auth" element={<Auth />} />
           <Route path="/dashboard" element={<Dashboard />} />
           <Route path="/dashboard/customers" element={<Customers />} />
