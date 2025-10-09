@@ -3,7 +3,7 @@ import { useNavigate, Link } from "react-router-dom";
 import { supabase } from "@/integrations/supabase/client";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
-import { Users, FileText, DollarSign, Briefcase, LogOut } from "lucide-react";
+import { Users, FileText, DollarSign, Briefcase, LogOut, BookOpen } from "lucide-react";
 import { useToast } from "@/hooks/use-toast";
 
 const Dashboard = () => {
@@ -176,6 +176,18 @@ const Dashboard = () => {
             <CardContent>
               <Link to="/dashboard/services">
                 <Button className="w-full">Voir les services</Button>
+              </Link>
+            </CardContent>
+          </Card>
+
+          <Card>
+            <CardHeader>
+              <CardTitle>Manuel des Employés</CardTitle>
+              <CardDescription>Fiches techniques et procédures</CardDescription>
+            </CardHeader>
+            <CardContent>
+              <Link to="/dashboard/handbook">
+                <Button className="w-full">Voir le manuel</Button>
               </Link>
             </CardContent>
           </Card>
