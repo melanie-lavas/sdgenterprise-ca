@@ -1,0 +1,133 @@
+import { Header } from "@/components/Header";
+import { Footer } from "@/components/Footer";
+import { Button } from "@/components/ui/button";
+import { Card, CardContent } from "@/components/ui/card";
+import { Check, Phone } from "lucide-react";
+import gazonImage from "@/assets/service-gazon.jpg";
+import { Link } from "react-router-dom";
+
+const GazonPage = () => {
+  return (
+    <div className="min-h-screen">
+      <Header />
+      <main>
+        {/* Hero Section */}
+        <section className="relative h-[400px] flex items-center justify-center">
+          <div className="absolute inset-0">
+            <img 
+              src={gazonImage} 
+              alt="Service de tonte de gazon professionnel" 
+              className="w-full h-full object-cover"
+            />
+            <div className="absolute inset-0 bg-gradient-to-r from-black/70 to-black/50" />
+          </div>
+          <div className="container relative z-10 text-white">
+            <h1 className="text-5xl font-bold mb-4">SDG Gazon</h1>
+            <p className="text-xl max-w-2xl">Service professionnel de tonte et d'entretien de pelouse</p>
+          </div>
+        </section>
+
+        {/* Description Section */}
+        <section className="py-16 bg-background">
+          <div className="container">
+            <div className="grid lg:grid-cols-2 gap-12 items-center">
+              <div>
+                <h2 className="text-3xl font-bold mb-6">Un gazon parfait tout l'été</h2>
+                <p className="text-lg text-muted-foreground mb-6">
+                  Notre équipe d'experts en entretien de pelouse vous offre un service complet pour maintenir votre gazon en santé et impeccable toute la saison. De la tonte régulière aux traitements spécialisés, nous prenons soin de votre pelouse comme si c'était la nôtre.
+                </p>
+                <p className="text-lg text-muted-foreground mb-8">
+                  Avec nos contrats saisonniers, vous n'avez plus à vous soucier de votre pelouse. Nous nous occupons de tout, de façon professionnelle et ponctuelle.
+                </p>
+                <div className="flex flex-wrap gap-4">
+                  <Button size="lg" asChild>
+                    <Link to="/#contact">Obtenir une soumission</Link>
+                  </Button>
+                  <Button size="lg" variant="outline" asChild>
+                    <a href="tel:819-313-8919">
+                      <Phone className="mr-2 h-4 w-4" />
+                      819-313-8919
+                    </a>
+                  </Button>
+                </div>
+              </div>
+              <div>
+                <Card>
+                  <CardContent className="p-6">
+                    <h3 className="text-2xl font-bold mb-6">Nos Services</h3>
+                    <ul className="space-y-4">
+                      {[
+                        "Tonte de pelouse régulière",
+                        "Contrats saisonniers personnalisés",
+                        "Déchaumage professionnel",
+                        "Semences et réensemencement",
+                        "Traitements fertilisants",
+                        "Aération du sol",
+                        "Contrôle des mauvaises herbes",
+                        "Bordures et finitions soignées"
+                      ].map((service) => (
+                        <li key={service} className="flex items-start gap-3">
+                          <Check className="h-5 w-5 text-accent shrink-0 mt-0.5" />
+                          <span>{service}</span>
+                        </li>
+                      ))}
+                    </ul>
+                  </CardContent>
+                </Card>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        {/* Why Choose Us */}
+        <section className="py-16 bg-muted/30">
+          <div className="container">
+            <h2 className="text-3xl font-bold text-center mb-12">Pourquoi choisir SDG Gazon ?</h2>
+            <div className="grid md:grid-cols-3 gap-8">
+              <Card>
+                <CardContent className="p-6">
+                  <h3 className="text-xl font-bold mb-3">Expertise Reconnue</h3>
+                  <p className="text-muted-foreground">
+                    Des années d'expérience dans l'entretien de pelouses résidentielles et commerciales.
+                  </p>
+                </CardContent>
+              </Card>
+              <Card>
+                <CardContent className="p-6">
+                  <h3 className="text-xl font-bold mb-3">Équipement Professionnel</h3>
+                  <p className="text-muted-foreground">
+                    Nous utilisons du matériel de qualité supérieure pour des résultats impeccables.
+                  </p>
+                </CardContent>
+              </Card>
+              <Card>
+                <CardContent className="p-6">
+                  <h3 className="text-xl font-bold mb-3">Service Fiable</h3>
+                  <p className="text-muted-foreground">
+                    Ponctualité et constance garanties avec nos contrats saisonniers.
+                  </p>
+                </CardContent>
+              </Card>
+            </div>
+          </div>
+        </section>
+
+        {/* CTA Section */}
+        <section className="py-16 bg-accent text-accent-foreground">
+          <div className="container text-center">
+            <h2 className="text-3xl font-bold mb-4">Prêt pour une pelouse parfaite ?</h2>
+            <p className="text-xl mb-8 max-w-2xl mx-auto">
+              Contactez-nous dès aujourd'hui pour une soumission gratuite et sans engagement
+            </p>
+            <Button size="lg" variant="secondary" asChild>
+              <Link to="/#contact">Demander une soumission gratuite</Link>
+            </Button>
+          </div>
+        </section>
+      </main>
+      <Footer />
+    </div>
+  );
+};
+
+export default GazonPage;

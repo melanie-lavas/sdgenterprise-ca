@@ -1,36 +1,43 @@
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
+import { Button } from "@/components/ui/button";
 import { Sprout, Snowflake, Scissors, TreePine, Home } from "lucide-react";
+import { Link } from "react-router-dom";
 
 const services = [
   {
     icon: Sprout,
     title: "SDG Gazon",
     description: "Service professionnel de tonte de pelouse, contrats saisonniers, déchaumage, semences et traitements.",
-    features: ["Contrats saisonniers", "Déchaumage", "Semences", "Traitements"]
+    features: ["Contrats saisonniers", "Déchaumage", "Semences", "Traitements"],
+    link: "/services/gazon"
   },
   {
     icon: Snowflake,
     title: "SDG Déneigement",
     description: "Service rapide et fiable pour vos entrées, stationnements et toitures. Appels d'urgence disponibles.",
-    features: ["Allées", "Trottoirs", "Toitures", "Appel d'urgence"]
+    features: ["Allées", "Trottoirs", "Toitures", "Appel d'urgence"],
+    link: "/services/deneigement"
   },
   {
     icon: Scissors,
     title: "SDG Taille Haies",
     description: "Service de taille de haies professionnel pour un entretien impeccable de vos espaces verts.",
-    features: ["Taille professionnelle", "Finition soignée", "Nettoyage inclus"]
+    features: ["Taille professionnelle", "Finition soignée", "Nettoyage inclus"],
+    link: "/services/taille-haies"
   },
   {
     icon: TreePine,
     title: "SDG Émondage & Élagage",
     description: "Abattage d'arbres, défrichage rapide et élagage professionnel pour la sécurité de votre propriété.",
-    features: ["Abattage d'arbres", "Défrichage", "Élagage", "Essouchage"]
+    features: ["Abattage d'arbres", "Défrichage", "Élagage", "Essouchage"],
+    link: "/services/emondage"
   },
   {
     icon: Home,
     title: "SDG Gouttières Experts",
     description: "Service complet de nettoyage et réparation de gouttières pour protéger votre maison.",
-    features: ["Nettoyage", "Réparation", "Installation", "Inspection"]
+    features: ["Nettoyage", "Réparation", "Installation", "Inspection"],
+    link: "/services/gouttieres"
   }
 ];
 
@@ -58,7 +65,7 @@ export const Services = () => {
                   <CardDescription className="text-base">{service.description}</CardDescription>
                 </CardHeader>
                 <CardContent>
-                  <ul className="space-y-2">
+                  <ul className="space-y-2 mb-6">
                     {service.features.map((feature) => (
                       <li key={feature} className="flex items-center gap-2 text-sm">
                         <div className="w-1.5 h-1.5 rounded-full bg-accent" />
@@ -66,6 +73,9 @@ export const Services = () => {
                       </li>
                     ))}
                   </ul>
+                  <Button asChild className="w-full">
+                    <Link to={service.link}>En savoir plus</Link>
+                  </Button>
                 </CardContent>
               </Card>
             );
