@@ -2,7 +2,7 @@ import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
-import { Check, Phone, Shield, TreePine, AlertTriangle, Leaf, BadgeCheck } from "lucide-react";
+import { Check, Phone, Shield, TreePine, AlertTriangle, Leaf, BadgeCheck, Facebook } from "lucide-react";
 import emondageImage from "@/assets/service-emondage.jpg";
 import { Link } from "react-router-dom";
 
@@ -40,6 +40,12 @@ const EmondagePage = () => {
                 <a href="tel:819-313-8919">
                   <Phone className="mr-2 h-5 w-5" />
                   819-313-8919
+                </a>
+              </Button>
+              <Button size="lg" variant="outline" className="bg-white/10 backdrop-blur-sm border-white/30 text-white hover:bg-white/20" asChild>
+                <a href="https://www.facebook.com/profile.php?id=61580286795657" target="_blank" rel="noopener noreferrer">
+                  <Facebook className="mr-2 h-5 w-5" />
+                  Facebook
                 </a>
               </Button>
             </div>

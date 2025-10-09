@@ -2,7 +2,7 @@ import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
-import { Check, Phone, Clock } from "lucide-react";
+import { Check, Phone, Clock, Facebook } from "lucide-react";
 import deneigementImage from "@/assets/service-deneigement.jpg";
 import { Link } from "react-router-dom";
 
@@ -47,6 +47,12 @@ const DeneigementPage = () => {
                     <a href="tel:819-313-8919">
                       <Phone className="mr-2 h-4 w-4" />
                       819-313-8919
+                    </a>
+                  </Button>
+                  <Button size="lg" variant="outline" asChild>
+                    <a href="https://www.facebook.com/profile.php?id=61579231937649" target="_blank" rel="noopener noreferrer">
+                      <Facebook className="mr-2 h-4 w-4" />
+                      Facebook
                     </a>
                   </Button>
                 </div>
