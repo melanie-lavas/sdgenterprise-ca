@@ -5,6 +5,12 @@ import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import { BrowserRouter, Routes, Route } from "react-router-dom";
 import Index from "./pages/Index";
 import NotFound from "./pages/NotFound";
+import Auth from "./pages/Auth";
+import Dashboard from "./pages/Dashboard";
+import Customers from "./pages/dashboard/Customers";
+import Quotes from "./pages/dashboard/Quotes";
+import Invoices from "./pages/dashboard/Invoices";
+import Services from "./pages/dashboard/Services";
 import GazonPage from "./pages/services/GazonPage";
 import DeneigementPage from "./pages/services/DeneigementPage";
 import TailleHaiesPage from "./pages/services/TailleHaiesPage";
@@ -21,6 +27,12 @@ const App = () => (
       <BrowserRouter>
         <Routes>
           <Route path="/" element={<Index />} />
+          <Route path="/auth" element={<Auth />} />
+          <Route path="/dashboard" element={<Dashboard />} />
+          <Route path="/dashboard/customers" element={<Customers />} />
+          <Route path="/dashboard/quotes" element={<Quotes />} />
+          <Route path="/dashboard/invoices" element={<Invoices />} />
+          <Route path="/dashboard/services" element={<Services />} />
           <Route path="/services/gazon" element={<GazonPage />} />
           <Route path="/services/deneigement" element={<DeneigementPage />} />
           <Route path="/services/taille-haies" element={<TailleHaiesPage />} />
