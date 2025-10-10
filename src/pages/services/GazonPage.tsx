@@ -3,7 +3,7 @@ import { Footer } from "@/components/Footer";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import { Check, Phone, Facebook } from "lucide-react";
-import gazonImage from "@/assets/service-gazon.jpg";
+import gazonImage from "@/assets/tondeuses-residentiel.jpg";
 import { Link } from "react-router-dom";
 
 const GazonPage = () => {

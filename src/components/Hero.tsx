@@ -1,5 +1,6 @@
 import { Button } from "@/components/ui/button";
 import { Phone } from "lucide-react";
+import heroImage from "@/assets/tondeuses-pont.jpg";
 
 export const Hero = () => {
   const scrollToContact = () => {
@@ -12,7 +13,7 @@ export const Hero = () => {
       <div 
         className="absolute inset-0 opacity-10"
         style={{
-          backgroundImage: "url('https://images.unsplash.com/photo-1558904541-efa843a96f01?auto=format&fit=crop&q=80')",
+          backgroundImage: `url(${heroImage})`,
           backgroundSize: "cover",
           backgroundPosition: "center",
         }}
