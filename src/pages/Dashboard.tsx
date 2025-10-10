@@ -3,7 +3,7 @@ import { useNavigate, Link } from "react-router-dom";
 import { supabase } from "@/integrations/supabase/client";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
-import { Users, FileText, DollarSign, Briefcase, LogOut, BookOpen } from "lucide-react";
+import { Users, FileText, Briefcase, LogOut } from "lucide-react";
 import { useToast } from "@/hooks/use-toast";
 
 const Dashboard = () => {
@@ -13,7 +13,6 @@ const Dashboard = () => {
   const [stats, setStats] = useState({
     customers: 0,
     quotes: 0,
-    invoices: 0,
     services: 0,
   });
 
@@ -32,17 +31,15 @@ const Dashboard = () => {
 
   const fetchStats = async () => {
     try {
-      const [customersRes, quotesRes, invoicesRes, servicesRes] = await Promise.all([
+      const [customersRes, quotesRes, servicesRes] = await Promise.all([
         supabase.from("customers").select("id", { count: "exact", head: true }),
         supabase.from("quotes").select("id", { count: "exact", head: true }),
-        supabase.from("invoices").select("id", { count: "exact", head: true }),
         supabase.from("services").select("id", { count: "exact", head: true }),
       ]);
 
       setStats({
         customers: customersRes.count || 0,
         quotes: quotesRes.count || 0,
-        invoices: invoicesRes.count || 0,
         services: servicesRes.count || 0,
       });
     } catch (error) {
@@ -85,11 +82,11 @@ const Dashboard = () => {
         <div className="mb-8">
           <h2 className="text-3xl font-bold mb-2">Tableau de bord</h2>
           <p className="text-muted-foreground">
-            Gérez vos clients, soumissions, factures et services
+            Gérez vos clients, soumissions et services
           </p>
         </div>
 
-        <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-4 mb-8">
+        <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3 mb-8">
           <Card>
             <CardHeader className="flex flex-row items-center justify-between pb-2">
               <CardTitle className="text-sm font-medium">Clients</CardTitle>
@@ -107,16 +104,6 @@ const Dashboard = () => {
             </CardHeader>
             <CardContent>
               <div className="text-2xl font-bold">{stats.quotes}</div>
-            </CardContent>
-          </Card>
-
-          <Card>
-            <CardHeader className="flex flex-row items-center justify-between pb-2">
-              <CardTitle className="text-sm font-medium">Factures</CardTitle>
-              <DollarSign className="h-4 w-4 text-muted-foreground" />
-            </CardHeader>
-            <CardContent>
-              <div className="text-2xl font-bold">{stats.invoices}</div>
             </CardContent>
           </Card>
 
@@ -152,18 +139,6 @@ const Dashboard = () => {
             <CardContent>
               <Link to="/dashboard/quotes">
                 <Button className="w-full">Voir les soumissions</Button>
-              </Link>
-            </CardContent>
-          </Card>
-
-          <Card>
-            <CardHeader>
-              <CardTitle>Factures</CardTitle>
-              <CardDescription>Créez et suivez vos factures</CardDescription>
-            </CardHeader>
-            <CardContent>
-              <Link to="/dashboard/invoices">
-                <Button className="w-full">Voir les factures</Button>
               </Link>
             </CardContent>
           </Card>
