@@ -1,5 +1,5 @@
 import { Button } from "@/components/ui/button";
-import { Phone } from "lucide-react";
+import { Mail } from "lucide-react";
 import heroImage from "@/assets/tondeuses-pont.jpg";
 
 export const Hero = () => {
@@ -29,10 +29,10 @@ export const Hero = () => {
           <Button size="lg" variant="secondary" onClick={scrollToContact} className="text-lg px-8">
             Soumission Gratuite
           </Button>
-          <a href="tel:8193138919">
+          <a href="mailto:info@sdgenterprise.ca">
             <Button size="lg" variant="outline" className="text-lg px-8 bg-white/10 hover:bg-white/20 border-white/30">
-              <Phone className="mr-2 h-5 w-5" />
-              819-313-8919
+              <Mail className="mr-2 h-5 w-5" />
+              info@sdgenterprise.ca
             </Button>
           </a>
         </div>
