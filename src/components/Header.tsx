@@ -1,6 +1,5 @@
-import { Phone, Mail, Facebook, LogIn } from "lucide-react";
+import { Phone, Facebook } from "lucide-react";
 import { Button } from "@/components/ui/button";
-import { Link } from "react-router-dom";
 import logo from "@/assets/logo_final.png";
 
 export const Header = () => {
@@ -51,12 +50,6 @@ export const Header = () => {
               <Facebook className="h-4 w-4" />
             </a>
           </div>
-          <Link to="/auth">
-            <Button variant="outline" size="sm">
-              <LogIn className="mr-2 h-4 w-4" />
-              Connexion
-            </Button>
-          </Link>
           <Button onClick={() => scrollToSection("contact")} variant="default">
             Soumission Gratuite
           </Button>
