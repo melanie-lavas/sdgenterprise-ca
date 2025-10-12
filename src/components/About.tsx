@@ -6,7 +6,7 @@ export const About = () => {
       <div className="container">
         <div className="grid lg:grid-cols-2 gap-12 items-center">
           <div>
-            <img src={logo} alt="SDG Entreprise Logo" className="w-64 h-64 mx-auto" />
+            <img src={logo} alt="SDG Entreprise Logo" className="w-48 mx-auto" />
           </div>
           <div className="space-y-6">
             <h2 className="text-4xl font-bold">À propos de SDG Entreprise</h2>
