@@ -29,7 +29,7 @@ const services = [
     icon: TreePine,
     title: "SDG Émondage & Élagage",
     description: "Abattage d'arbres, défrichage rapide et élagage professionnel pour la sécurité de votre propriété.",
-    features: ["Abattage d'arbres", "Défrichage", "Élagage", "Essouchage"],
+    features: ["Abattage d'arbres", "Défrichage", "Élagage", "Déssouchage"],
     link: "/services/emondage"
   },
   {
