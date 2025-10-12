@@ -66,7 +66,7 @@ const GazonPage = () => {
                         "Tonte de pelouse régulière",
                         "Contrats saisonniers personnalisés",
                         "Déchaumage professionnel",
-                        "Semences et réensemencement",
+                        "Semences",
                         "Traitements fertilisants",
                         "Aération du sol",
                         "Contrôle des mauvaises herbes",
