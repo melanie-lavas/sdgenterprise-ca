@@ -107,8 +107,6 @@ const EmondagePage = () => {
                         { title: "Défrichage de terrains", desc: "Nettoyage complet de votre terrain" },
                         { title: "Dessouchage", desc: "Enlèvement de souches et racines" },
                         { title: "Haubanage d'arbres", desc: "Soutien et stabilisation" },
-                        { title: "Ramassage de feuilles", desc: "Collecte et disposition des feuilles mortes" },
-                        { title: "Ouverture et fermeture de terrains", desc: "Préparation saisonnière de vos espaces extérieurs" },
                         { title: "Diagnostic de santé", desc: "Évaluation par arboriste certifié" },
                         { title: "Nettoyage complet", desc: "Disposition de tous les débris" }
                       ].map((service) => (

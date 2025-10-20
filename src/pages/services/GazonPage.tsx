@@ -70,7 +70,9 @@ const GazonPage = () => {
                         "Traitements fertilisants",
                         "Aération du sol",
                         "Contrôle des mauvaises herbes",
-                        "Bordures et finitions soignées"
+                        "Bordures et finitions soignées",
+                        "Ramassage de feuilles",
+                        "Ouverture et fermeture de terrains"
                       ].map((service) => (
                         <li key={service} className="flex items-start gap-3">
                           <Check className="h-5 w-5 text-accent shrink-0 mt-0.5" />
