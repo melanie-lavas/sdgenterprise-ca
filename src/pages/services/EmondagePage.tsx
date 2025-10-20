@@ -71,20 +71,12 @@ const EmondagePage = () => {
                   </p>
                 </div>
 
-                <div className="grid grid-cols-2 gap-4">
-                  <Card className="border-accent/20">
-                    <CardContent className="p-6 text-center">
-                      <div className="text-4xl font-bold text-accent mb-2">15+</div>
-                      <p className="text-sm text-muted-foreground">Ans d'expérience</p>
-                    </CardContent>
-                  </Card>
-                  <Card className="border-accent/20">
-                    <CardContent className="p-6 text-center">
-                      <div className="text-4xl font-bold text-accent mb-2">100%</div>
-                      <p className="text-sm text-muted-foreground">Satisfaction client</p>
-                    </CardContent>
-                  </Card>
-                </div>
+                <Card className="border-accent/20">
+                  <CardContent className="p-6 text-center">
+                    <div className="text-4xl font-bold text-accent mb-2">100%</div>
+                    <p className="text-sm text-muted-foreground">Satisfaction client</p>
+                  </CardContent>
+                </Card>
 
                 <div className="bg-accent/5 border-l-4 border-accent p-6 rounded-r-lg">
                   <div className="flex items-start gap-3">
@@ -111,9 +103,12 @@ const EmondagePage = () => {
                         { title: "Abattage d'arbres dangereux", desc: "Élimination sécuritaire d'arbres à risque" },
                         { title: "Élagage d'entretien et sécuritaire", desc: "Taille professionnelle pour santé des arbres" },
                         { title: "Émondage professionnel", desc: "Coupe experte des branches" },
+                        { title: "Rabattage", desc: "Réduction contrôlée de la hauteur et du volume des arbres" },
                         { title: "Défrichage de terrains", desc: "Nettoyage complet de votre terrain" },
                         { title: "Dessouchage", desc: "Enlèvement de souches et racines" },
                         { title: "Haubanage d'arbres", desc: "Soutien et stabilisation" },
+                        { title: "Ramassage de feuilles", desc: "Collecte et disposition des feuilles mortes" },
+                        { title: "Ouverture et fermeture de terrains", desc: "Préparation saisonnière de vos espaces extérieurs" },
                         { title: "Diagnostic de santé", desc: "Évaluation par arboriste certifié" },
                         { title: "Nettoyage complet", desc: "Disposition de tous les débris" }
                       ].map((service) => (
