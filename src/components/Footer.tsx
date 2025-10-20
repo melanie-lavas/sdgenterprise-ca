@@ -1,4 +1,4 @@
-import logo from "@/assets/logo_final.png";
+import logo from "@/assets/logo_final_corriger.png";
 import { Phone, Mail, Facebook } from "lucide-react";
 
 export const Footer = () => {

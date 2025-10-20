@@ -1,6 +1,6 @@
 import { Phone, Facebook } from "lucide-react";
 import { Button } from "@/components/ui/button";
-import logo from "@/assets/logo_final.png";
+import logo from "@/assets/logo_final_corriger.png";
 
 export const Header = () => {
   const scrollToSection = (id: string) => {
