@@ -2,7 +2,6 @@ import { Card } from "@/components/ui/card";
 import tondeusesResidentiel from "@/assets/tondeuses-residentiel.jpg";
 import tondeusesPont from "@/assets/tondeuses-pont.jpg";
 import ratissageFeuilles from "@/assets/ratissage-feuilles.png";
-import sdgBranding from "@/assets/sdg-services-branding.png";
 import gallery1 from "@/assets/gallery-1.jpg";
 import gallery2 from "@/assets/gallery-2.webp";
 import serviceGazon from "@/assets/service-gazon.jpg";
@@ -14,7 +13,6 @@ const images = [
   { src: tondeusesResidentiel, alt: "Service de tonte résidentiel professionnel" },
   { src: tondeusesPont, alt: "Équipement de tonte sur pont" },
   { src: ratissageFeuilles, alt: "Service de ratissage de feuilles" },
-  { src: sdgBranding, alt: "SDG Services - Image de marque" },
   { src: gallery1, alt: "Travaux d'entretien extérieur" },
   { src: gallery2, alt: "Services professionnels SDG" },
   { src: serviceGazon, alt: "Entretien de pelouse professionnel" },
