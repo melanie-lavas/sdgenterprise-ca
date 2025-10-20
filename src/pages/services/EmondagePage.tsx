@@ -105,7 +105,7 @@ const EmondagePage = () => {
                         { title: "Émondage professionnel", desc: "Coupe experte des branches" },
                         { title: "Rabattage", desc: "Réduction contrôlée de la hauteur et du volume des arbres" },
                         { title: "Défrichage de terrains", desc: "Nettoyage complet de votre terrain" },
-                        { title: "Dessouchage", desc: "Enlèvement de souches et racines" },
+                        { title: "Déssouchage", desc: "Enlèvement de souches et racines" },
                         { title: "Haubanage d'arbres", desc: "Soutien et stabilisation" },
                         { title: "Diagnostic de santé", desc: "Évaluation par arboriste certifié" },
                         { title: "Nettoyage complet", desc: "Disposition de tous les débris" }
