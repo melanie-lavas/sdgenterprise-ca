@@ -5,6 +5,13 @@ import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/com
 import { Phone, Mail, MapPin, Clock } from "lucide-react";
 import { useState } from "react";
 import { useToast } from "@/hooks/use-toast";
+import { z } from "zod";
+
+const contactSchema = z.object({
+  name: z.string().trim().min(1, "Le nom est requis").max(100, "Le nom doit contenir moins de 100 caractères"),
+  email: z.string().trim().email("Adresse email invalide").max(255, "L'email doit contenir moins de 255 caractères"),
+  message: z.string().trim().min(10, "Le message doit contenir au moins 10 caractères").max(1000, "Le message doit contenir moins de 1000 caractères"),
+});
 
 export const Contact = () => {
   const { toast } = useToast();
@@ -17,18 +24,30 @@ export const Contact = () => {
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
     
-    const mailtoLink = `mailto:info@sdgenterprise.ca?subject=Demande de soumission de ${formData.name}&body=${encodeURIComponent(
-      `Nom: ${formData.name}\nEmail: ${formData.email}\n\nMessage:\n${formData.message}`
-    )}`;
-    
-    window.location.href = mailtoLink;
-    
-    toast({
-      title: "Merci pour votre demande!",
-      description: "Nous vous contacterons bientôt.",
-    });
-    
-    setFormData({ name: "", email: "", message: "" });
+    try {
+      const validatedData = contactSchema.parse(formData);
+      
+      const mailtoLink = `mailto:info@sdgenterprise.ca?subject=${encodeURIComponent(`Demande de soumission de ${validatedData.name}`)}&body=${encodeURIComponent(
+        `Nom: ${validatedData.name}\nEmail: ${validatedData.email}\n\nMessage:\n${validatedData.message}`
+      )}`;
+      
+      window.location.href = mailtoLink;
+      
+      toast({
+        title: "Merci pour votre demande!",
+        description: "Nous vous contacterons bientôt.",
+      });
+      
+      setFormData({ name: "", email: "", message: "" });
+    } catch (error) {
+      if (error instanceof z.ZodError) {
+        toast({
+          title: "Erreur de validation",
+          description: error.errors[0].message,
+          variant: "destructive",
+        });
+      }
+    }
   };
 
   return (
