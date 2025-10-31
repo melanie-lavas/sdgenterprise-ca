@@ -22,7 +22,7 @@ const DeneigementPage = () => {
             <div className="absolute inset-0 bg-gradient-to-r from-black/70 to-black/50" />
           </div>
           <div className="container relative z-10 text-white">
-            <h1 className="text-5xl font-bold mb-4">SDG Déneigement Manuel</h1>
+            <h1 className="text-5xl font-bold mb-4">SDG Déneigement</h1>
             <p className="text-xl max-w-2xl">Service rapide et fiable pour l'hiver québécois</p>
           </div>
         </section>
