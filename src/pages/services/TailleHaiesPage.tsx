@@ -5,10 +5,43 @@ import { Card, CardContent } from "@/components/ui/card";
 import { Check, Phone, Facebook } from "lucide-react";
 import haiesImage from "@/assets/service-haies.jpg";
 import { Link } from "react-router-dom";
+import { Helmet } from "react-helmet-async";
 
 const TailleHaiesPage = () => {
   return (
     <div className="min-h-screen">
+      <Helmet>
+        <title>Taille de Haies et Arbustes Nicolet | Service Professionnel | SDG</title>
+        <meta name="description" content="Service professionnel de taille de haies de cèdres et arbustes à Nicolet. Finitions impeccables, taille architecturale, nettoyage inclus. Experts en taille ornementale. ☎️ 819-313-8919" />
+        <meta name="keywords" content="taille haies Nicolet, taille haies cèdres, taille arbustes Nicolet, taille ornementale, mise en forme haies, paysagiste Nicolet, entretien haies, taille troènes" />
+        <link rel="canonical" href="https://sdgenterprise.ca/services/taille-haies" />
+        
+        <meta property="og:type" content="website" />
+        <meta property="og:url" content="https://sdgenterprise.ca/services/taille-haies" />
+        <meta property="og:title" content="Taille de Haies et Arbustes Nicolet | SDG" />
+        <meta property="og:description" content="Service professionnel de taille de haies et arbustes à Nicolet. Finitions impeccables!" />
+        
+        <script type="application/ld+json">
+          {JSON.stringify({
+            "@context": "https://schema.org",
+            "@type": "Service",
+            "serviceType": "Taille de Haies et Arbustes",
+            "provider": {
+              "@type": "LocalBusiness",
+              "name": "SDG Entreprise",
+              "telephone": "819-313-8919",
+              "address": {
+                "@type": "PostalAddress",
+                "addressLocality": "Nicolet",
+                "addressRegion": "QC",
+                "addressCountry": "CA"
+              }
+            },
+            "areaServed": "Nicolet",
+            "description": "Service professionnel de taille de haies de cèdres et arbustes ornementaux à Nicolet"
+          })}
+        </script>
+      </Helmet>
       <Header />
       <main>
         {/* Hero Section */}

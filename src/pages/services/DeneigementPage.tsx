@@ -5,10 +5,49 @@ import { Card, CardContent } from "@/components/ui/card";
 import { Check, Phone, Clock, Facebook } from "lucide-react";
 import deneigementImage from "@/assets/service-deneigement.jpg";
 import { Link } from "react-router-dom";
+import { Helmet } from "react-helmet-async";
 
 const DeneigementPage = () => {
   return (
     <div className="min-h-screen">
+      <Helmet>
+        <title>Déneigement Résidentiel et Commercial Nicolet | Service 24/7 | SDG</title>
+        <meta name="description" content="Service de déneigement professionnel à Nicolet. Déneigement résidentiel, commercial et urgence 24/7. Intervention rapide après tempête. Contrats saisonniers disponibles. ☎️ 819-313-8919" />
+        <meta name="keywords" content="déneigement Nicolet, déneigement résidentiel, déneigement commercial, déneigement urgence 24/7, contrat déneigement saisonnier, épandage sel, déneigement toiture, service hiver Nicolet" />
+        <link rel="canonical" href="https://sdgenterprise.ca/services/deneigement" />
+        
+        <meta property="og:type" content="website" />
+        <meta property="og:url" content="https://sdgenterprise.ca/services/deneigement" />
+        <meta property="og:title" content="Déneigement 24/7 Nicolet | SDG" />
+        <meta property="og:description" content="Service de déneigement professionnel à Nicolet. Urgence 24/7. Contrats saisonniers disponibles!" />
+        
+        <script type="application/ld+json">
+          {JSON.stringify({
+            "@context": "https://schema.org",
+            "@type": "Service",
+            "serviceType": "Déneigement",
+            "provider": {
+              "@type": "LocalBusiness",
+              "name": "SDG Entreprise",
+              "telephone": "819-313-8919",
+              "address": {
+                "@type": "PostalAddress",
+                "addressLocality": "Nicolet",
+                "addressRegion": "QC",
+                "addressCountry": "CA"
+              }
+            },
+            "areaServed": "Nicolet",
+            "availableChannel": {
+              "@type": "ServiceChannel",
+              "availableLanguage": "French",
+              "serviceLocation": "Nicolet, QC"
+            },
+            "hoursAvailable": "24/7",
+            "description": "Service de déneigement résidentiel et commercial disponible 24/7 à Nicolet"
+          })}
+        </script>
+      </Helmet>
       <Header />
       <main>
         {/* Hero Section */}

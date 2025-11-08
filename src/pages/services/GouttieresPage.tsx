@@ -5,10 +5,43 @@ import { Card, CardContent } from "@/components/ui/card";
 import { Check, Phone, Facebook } from "lucide-react";
 import gouttieresImage from "@/assets/service-gouttieres.jpg";
 import { Link } from "react-router-dom";
+import { Helmet } from "react-helmet-async";
 
 const GouttieresPage = () => {
   return (
     <div className="min-h-screen">
+      <Helmet>
+        <title>Nettoyage et Réparation de Gouttières Nicolet | Installation | SDG</title>
+        <meta name="description" content="Service professionnel de nettoyage, réparation et installation de gouttières à Nicolet. Débouchage descentes pluviales, protecteurs de gouttières. Travail sécuritaire garanti. ☎️ 819-313-8919" />
+        <meta name="keywords" content="nettoyage gouttières Nicolet, réparation gouttières, installation gouttières, débouchage gouttières, protecteurs gouttières, service gouttières Nicolet, entretien gouttières" />
+        <link rel="canonical" href="https://sdgenterprise.ca/services/gouttieres" />
+        
+        <meta property="og:type" content="website" />
+        <meta property="og:url" content="https://sdgenterprise.ca/services/gouttieres" />
+        <meta property="og:title" content="Nettoyage et Réparation Gouttières Nicolet | SDG" />
+        <meta property="og:description" content="Service complet de gouttières à Nicolet. Nettoyage, réparation et installation professionnelle!" />
+        
+        <script type="application/ld+json">
+          {JSON.stringify({
+            "@context": "https://schema.org",
+            "@type": "Service",
+            "serviceType": "Nettoyage et Réparation de Gouttières",
+            "provider": {
+              "@type": "LocalBusiness",
+              "name": "SDG Entreprise",
+              "telephone": "819-313-8919",
+              "address": {
+                "@type": "PostalAddress",
+                "addressLocality": "Nicolet",
+                "addressRegion": "QC",
+                "addressCountry": "CA"
+              }
+            },
+            "areaServed": "Nicolet",
+            "description": "Service professionnel de nettoyage, réparation et installation de gouttières à Nicolet"
+          })}
+        </script>
+      </Helmet>
       <Header />
       <main>
         {/* Hero Section */}

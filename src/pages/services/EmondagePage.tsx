@@ -5,10 +5,43 @@ import { Card, CardContent } from "@/components/ui/card";
 import { Check, Phone, Shield, TreePine, AlertTriangle, Leaf, BadgeCheck, Facebook } from "lucide-react";
 import emondageImage from "@/assets/service-emondage.jpg";
 import { Link } from "react-router-dom";
+import { Helmet } from "react-helmet-async";
 
 const EmondagePage = () => {
   return (
     <div className="min-h-screen">
+      <Helmet>
+        <title>Émondage et Élagage d'Arbres Nicolet | SDG Services Professionnels</title>
+        <meta name="description" content="Service professionnel d'émondage et élagage d'arbres à Nicolet. Abattage sécuritaire, défrichage, élagage d'entretien. Arboristes certifiés et assurés. Soumission gratuite 24h. ☎️ 819-313-8919" />
+        <meta name="keywords" content="émondage Nicolet, élagage arbres Nicolet, abattage arbres, arboriste Nicolet, défrichage terrain, élagage professionnel, émondeur certifié, taille arbres Nicolet, déssouchage, haubanage arbres, service arboriculture" />
+        <link rel="canonical" href="https://sdgenterprise.ca/services/emondage" />
+        
+        <meta property="og:type" content="website" />
+        <meta property="og:url" content="https://sdgenterprise.ca/services/emondage" />
+        <meta property="og:title" content="Émondage et Élagage d'Arbres Nicolet | SDG" />
+        <meta property="og:description" content="Service professionnel d'émondage et élagage à Nicolet. Arboristes certifiés. Soumission gratuite!" />
+        
+        <script type="application/ld+json">
+          {JSON.stringify({
+            "@context": "https://schema.org",
+            "@type": "Service",
+            "serviceType": "Émondage et Élagage d'Arbres",
+            "provider": {
+              "@type": "LocalBusiness",
+              "name": "SDG Entreprise",
+              "telephone": "819-313-8919",
+              "address": {
+                "@type": "PostalAddress",
+                "addressLocality": "Nicolet",
+                "addressRegion": "QC",
+                "addressCountry": "CA"
+              }
+            },
+            "areaServed": "Nicolet",
+            "description": "Service professionnel d'émondage, élagage et abattage d'arbres à Nicolet par arboristes certifiés"
+          })}
+        </script>
+      </Helmet>
       <Header />
       <main>
         {/* Hero Section */}
