@@ -2,7 +2,7 @@ import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
-import { Phone, Mail, MapPin, Clock } from "lucide-react";
+import { Mail, MapPin, Clock } from "lucide-react";
 import { useState } from "react";
 import { useToast } from "@/hooks/use-toast";
 import { z } from "zod";
@@ -27,7 +27,7 @@ export const Contact = () => {
     try {
       const validatedData = contactSchema.parse(formData);
       
-      const mailtoLink = `mailto:info@sdgenterprise.ca?subject=${encodeURIComponent(`Demande de soumission de ${validatedData.name}`)}&body=${encodeURIComponent(
+      const mailtoLink = `mailto:info.services3m@gmail.com?subject=${encodeURIComponent(`Demande de soumission de ${validatedData.name}`)}&body=${encodeURIComponent(
         `Nom: ${validatedData.name}\nEmail: ${validatedData.email}\n\nMessage:\n${validatedData.message}`
       )}`;
       
@@ -68,23 +68,13 @@ export const Contact = () => {
                 <CardDescription>Nous sommes là pour vous aider</CardDescription>
               </CardHeader>
               <CardContent className="space-y-4">
-                <a href="tel:8193138919" className="flex items-center gap-3 p-3 rounded-lg hover:bg-accent/10 transition-colors">
-                  <div className="w-10 h-10 bg-accent/10 rounded-full flex items-center justify-center">
-                    <Phone className="h-5 w-5 text-accent" />
-                  </div>
-                  <div>
-                    <p className="font-medium">Téléphone</p>
-                    <p className="text-sm text-muted-foreground">819-313-8919</p>
-                  </div>
-                </a>
-
-                <a href="mailto:info@sdgenterprise.ca" className="flex items-center gap-3 p-3 rounded-lg hover:bg-accent/10 transition-colors">
+                <a href="mailto:info.services3m@gmail.com" className="flex items-center gap-3 p-3 rounded-lg hover:bg-accent/10 transition-colors">
                   <div className="w-10 h-10 bg-accent/10 rounded-full flex items-center justify-center">
                     <Mail className="h-5 w-5 text-accent" />
                   </div>
                   <div>
                     <p className="font-medium">Email</p>
-                    <p className="text-sm text-muted-foreground">info@sdgenterprise.ca</p>
+                    <p className="text-sm text-muted-foreground">info.services3m@gmail.com</p>
                   </div>
                 </a>
 
