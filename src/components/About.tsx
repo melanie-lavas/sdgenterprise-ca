@@ -1,8 +1,6 @@
 import logo from "@/assets/logo_final_corriger.png";
-
 export const About = () => {
-  return (
-    <section id="apropos" className="py-20">
+  return <section id="apropos" className="py-20">
       <div className="container">
         <div className="grid lg:grid-cols-2 gap-12 items-center">
           <div>
@@ -18,15 +16,7 @@ export const About = () => {
               la sécurité et la durabilité de vos espaces extérieurs.
             </p>
             
-            <div className="bg-accent/10 p-6 rounded-lg border-l-4 border-accent">
-              <h3 className="text-2xl font-semibold mb-4">Notre Mission</h3>
-              <p className="text-muted-foreground">
-                Notre mission est claire : <strong>simplifier la vie de nos clients en centralisant des 
-                services fiables et de qualité sous une même bannière</strong>. Nous croyons qu'une propriété 
-                bien entretenue reflète non seulement l'image de ses occupants, mais contribue aussi à un 
-                milieu de vie harmonieux et sécuritaire.
-              </p>
-            </div>
+            
 
             <p className="text-muted-foreground">
               Grâce à une équipe engagée et passionnée, <strong>SDG</strong> s'efforce d'offrir des solutions 
@@ -36,6 +26,5 @@ export const About = () => {
           </div>
         </div>
       </div>
-    </section>
-  );
+    </section>;
 };
