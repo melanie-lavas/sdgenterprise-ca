@@ -2,7 +2,7 @@ import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
-import { Check, Phone, Facebook } from "lucide-react";
+import { Check, Facebook } from "lucide-react";
 import haiesImage from "@/assets/service-haies.jpg";
 import { Link } from "react-router-dom";
 import { Helmet } from "react-helmet-async";
@@ -11,14 +11,14 @@ const TailleHaiesPage = () => {
   return (
     <div className="min-h-screen">
       <Helmet>
-        <title>Taille de Haies et Arbustes Nicolet | Service Professionnel | SDG</title>
-        <meta name="description" content="Service professionnel de taille de haies de cèdres et arbustes à Nicolet. Finitions impeccables, taille architecturale, nettoyage inclus. Experts en taille ornementale. ☎️ 819-313-8919" />
+        <title>Taille de Haies et Arbustes Nicolet | Service Professionnel | Services 3M</title>
+        <meta name="description" content="Service professionnel de taille de haies de cèdres et arbustes à Nicolet. Finitions impeccables, taille architecturale, nettoyage inclus. Experts en taille ornementale." />
         <meta name="keywords" content="taille haies Nicolet, taille haies cèdres, taille arbustes Nicolet, taille ornementale, mise en forme haies, paysagiste Nicolet, entretien haies, taille troènes" />
         <link rel="canonical" href="https://sdgenterprise.ca/services/taille-haies" />
         
         <meta property="og:type" content="website" />
         <meta property="og:url" content="https://sdgenterprise.ca/services/taille-haies" />
-        <meta property="og:title" content="Taille de Haies et Arbustes Nicolet | SDG" />
+        <meta property="og:title" content="Taille de Haies et Arbustes Nicolet | Services 3M" />
         <meta property="og:description" content="Service professionnel de taille de haies et arbustes à Nicolet. Finitions impeccables!" />
         
         <script type="application/ld+json">
@@ -28,8 +28,8 @@ const TailleHaiesPage = () => {
             "serviceType": "Taille de Haies et Arbustes",
             "provider": {
               "@type": "LocalBusiness",
-              "name": "SDG Entreprise",
-              "telephone": "819-313-8919",
+              "name": "Services 3M",
+              "telephone": "",
               "address": {
                 "@type": "PostalAddress",
                 "addressLocality": "Nicolet",
@@ -55,7 +55,7 @@ const TailleHaiesPage = () => {
             <div className="absolute inset-0 bg-gradient-to-r from-black/70 to-black/50" />
           </div>
           <div className="container relative z-10 text-white">
-            <h1 className="text-5xl font-bold mb-4">SDG Taille Haies</h1>
+            <h1 className="text-5xl font-bold mb-4">Taille de Haies</h1>
             <p className="text-xl max-w-2xl">Taille professionnelle pour des haies impeccables</p>
           </div>
         </section>
@@ -75,12 +75,6 @@ const TailleHaiesPage = () => {
                 <div className="flex flex-wrap gap-4">
                   <Button size="lg" asChild>
                     <Link to="/#contact">Obtenir une soumission</Link>
-                  </Button>
-                  <Button size="lg" variant="outline" asChild>
-                    <a href="tel:819-313-8919">
-                      <Phone className="mr-2 h-4 w-4" />
-                      819-313-8919
-                    </a>
                   </Button>
                   <Button size="lg" variant="outline" asChild>
                     <a href="https://www.facebook.com/profile.php?id=61580525523165" target="_blank" rel="noopener noreferrer">

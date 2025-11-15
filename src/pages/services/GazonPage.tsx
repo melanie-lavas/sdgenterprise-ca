@@ -2,7 +2,7 @@ import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
-import { Check, Phone, Facebook } from "lucide-react";
+import { Check, Facebook } from "lucide-react";
 import gazonImage from "@/assets/tondeuses-residentiel.jpg";
 import { Link } from "react-router-dom";
 import { Helmet } from "react-helmet-async";
@@ -11,14 +11,14 @@ const GazonPage = () => {
   return (
     <div className="min-h-screen">
       <Helmet>
-        <title>Tonte de Gazon et Entretien de Pelouse Nicolet | Contrats Saisonniers | SDG</title>
-        <meta name="description" content="Service professionnel de tonte de gazon et entretien de pelouse à Nicolet. Contrats saisonniers, déchaumage, aération, fertilisation. Résultats impeccables garantis. ☎️ 819-313-8919" />
+        <title>Tonte de Gazon et Entretien de Pelouse Nicolet | Contrats Saisonniers | Services 3M</title>
+        <meta name="description" content="Service professionnel de tonte de gazon et entretien de pelouse à Nicolet. Contrats saisonniers, déchaumage, aération, fertilisation. Résultats impeccables garantis." />
         <meta name="keywords" content="tonte gazon Nicolet, entretien pelouse Nicolet, contrat saisonnier gazon, déchaumage Nicolet, aération pelouse, fertilisation gazon, traitement mauvaises herbes, paysagiste Nicolet, entretien paysager" />
         <link rel="canonical" href="https://sdgenterprise.ca/services/gazon" />
         
         <meta property="og:type" content="website" />
         <meta property="og:url" content="https://sdgenterprise.ca/services/gazon" />
-        <meta property="og:title" content="Tonte de Gazon et Entretien Pelouse Nicolet | SDG" />
+        <meta property="og:title" content="Tonte de Gazon et Entretien Pelouse Nicolet | Services 3M" />
         <meta property="og:description" content="Service professionnel de tonte et entretien de pelouse à Nicolet. Contrats saisonniers disponibles!" />
         
         <script type="application/ld+json">
@@ -28,8 +28,8 @@ const GazonPage = () => {
             "serviceType": "Tonte de Gazon et Entretien de Pelouse",
             "provider": {
               "@type": "LocalBusiness",
-              "name": "SDG Entreprise",
-              "telephone": "819-313-8919",
+              "name": "Services 3M",
+              "telephone": "",
               "address": {
                 "@type": "PostalAddress",
                 "addressLocality": "Nicolet",
@@ -55,7 +55,7 @@ const GazonPage = () => {
             <div className="absolute inset-0 bg-gradient-to-r from-black/70 to-black/50" />
           </div>
           <div className="container relative z-10 text-white">
-            <h1 className="text-5xl font-bold mb-4">SDG Gazon</h1>
+            <h1 className="text-5xl font-bold mb-4">Tonte de Gazon</h1>
             <p className="text-xl max-w-2xl">Service professionnel de tonte et d'entretien de pelouse</p>
           </div>
         </section>
@@ -75,12 +75,6 @@ const GazonPage = () => {
                 <div className="flex flex-wrap gap-4">
                   <Button size="lg" asChild>
                     <Link to="/#contact">Obtenir une soumission</Link>
-                  </Button>
-                  <Button size="lg" variant="outline" asChild>
-                    <a href="tel:819-313-8919">
-                      <Phone className="mr-2 h-4 w-4" />
-                      819-313-8919
-                    </a>
                   </Button>
                   <Button size="lg" variant="outline" asChild>
                     <a href="https://www.facebook.com/profile.php?id=100093129186184" target="_blank" rel="noopener noreferrer">

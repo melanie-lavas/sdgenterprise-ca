@@ -2,7 +2,7 @@ import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
-import { Check, Phone, Shield, TreePine, AlertTriangle, Leaf, BadgeCheck, Facebook } from "lucide-react";
+import { Check, Shield, TreePine, AlertTriangle, Leaf, BadgeCheck, Facebook } from "lucide-react";
 import emondageImage from "@/assets/service-emondage.jpg";
 import { Link } from "react-router-dom";
 import { Helmet } from "react-helmet-async";
@@ -11,14 +11,14 @@ const EmondagePage = () => {
   return (
     <div className="min-h-screen">
       <Helmet>
-        <title>Émondage et Élagage d'Arbres Nicolet | SDG Services Professionnels</title>
-        <meta name="description" content="Service professionnel d'émondage et élagage d'arbres à Nicolet. Abattage sécuritaire, défrichage, élagage d'entretien. Arboristes certifiés et assurés. Soumission gratuite 24h. ☎️ 819-313-8919" />
+        <title>Émondage et Élagage d'Arbres Nicolet | Services 3M Arboriculture</title>
+        <meta name="description" content="Service professionnel d'émondage et élagage d'arbres à Nicolet. Abattage sécuritaire, défrichage, élagage d'entretien. Arboristes certifiés et assurés. Soumission gratuite 24h." />
         <meta name="keywords" content="émondage Nicolet, élagage arbres Nicolet, abattage arbres, arboriste Nicolet, défrichage terrain, élagage professionnel, émondeur certifié, taille arbres Nicolet, déssouchage, haubanage arbres, service arboriculture" />
         <link rel="canonical" href="https://sdgenterprise.ca/services/emondage" />
         
         <meta property="og:type" content="website" />
         <meta property="og:url" content="https://sdgenterprise.ca/services/emondage" />
-        <meta property="og:title" content="Émondage et Élagage d'Arbres Nicolet | SDG" />
+        <meta property="og:title" content="Émondage et Élagage d'Arbres Nicolet | Services 3M" />
         <meta property="og:description" content="Service professionnel d'émondage et élagage à Nicolet. Arboristes certifiés. Soumission gratuite!" />
         
         <script type="application/ld+json">
@@ -28,8 +28,8 @@ const EmondagePage = () => {
             "serviceType": "Émondage et Élagage d'Arbres",
             "provider": {
               "@type": "LocalBusiness",
-              "name": "SDG Entreprise",
-              "telephone": "819-313-8919",
+              "name": "Services 3M",
+              "telephone": "",
               "address": {
                 "@type": "PostalAddress",
                 "addressLocality": "Nicolet",
@@ -60,7 +60,7 @@ const EmondagePage = () => {
               <span className="text-sm font-semibold text-accent">Service Certifié & Assuré</span>
             </div>
             <h1 className="text-5xl md:text-6xl font-bold mb-6 animate-in slide-in-from-bottom duration-700">
-              SDG Émondage & Élagage
+              Émondage & Élagage
             </h1>
             <p className="text-xl md:text-2xl max-w-3xl mx-auto mb-8 animate-in slide-in-from-bottom duration-700 delay-100">
               Experts en abattage d'arbres, élagage professionnel et émondage sécuritaire
@@ -68,12 +68,6 @@ const EmondagePage = () => {
             <div className="flex flex-wrap gap-4 justify-center animate-in slide-in-from-bottom duration-700 delay-200">
               <Button size="lg" className="shadow-lg" asChild>
                 <Link to="/#contact">Soumission Gratuite</Link>
-              </Button>
-              <Button size="lg" variant="outline" className="bg-white/10 backdrop-blur-sm border-white/30 text-white hover:bg-white/20" asChild>
-                <a href="tel:819-313-8919">
-                  <Phone className="mr-2 h-5 w-5" />
-                  819-313-8919
-                </a>
               </Button>
               <Button size="lg" variant="outline" className="bg-white/10 backdrop-blur-sm border-white/30 text-white hover:bg-white/20" asChild>
                 <a href="https://www.facebook.com/profile.php?id=61580286795657" target="_blank" rel="noopener noreferrer">
@@ -230,12 +224,6 @@ const EmondagePage = () => {
               <div className="flex flex-wrap gap-4 justify-center">
                 <Button size="lg" variant="secondary" className="shadow-xl text-lg px-8" asChild>
                   <Link to="/#contact">Demander une soumission gratuite</Link>
-                </Button>
-                <Button size="lg" variant="outline" className="bg-white/10 backdrop-blur-sm border-accent-foreground/30 text-accent-foreground hover:bg-white/20 shadow-xl text-lg px-8" asChild>
-                  <a href="tel:819-313-8919">
-                    <Phone className="mr-2 h-5 w-5" />
-                    819-313-8919
-                  </a>
                 </Button>
               </div>
               <p className="mt-8 text-sm opacity-75">
