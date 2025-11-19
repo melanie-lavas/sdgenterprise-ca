@@ -1,11 +1,8 @@
 import logo from "@/assets/logo_final_corriger.png";
 import { Mail, Facebook } from "lucide-react";
-
 export const Footer = () => {
   const currentYear = new Date().getFullYear();
-
-  return (
-    <footer className="bg-primary text-primary-foreground py-12">
+  return <footer className="bg-primary text-primary-foreground py-12">
       <div className="container">
         <div className="grid md:grid-cols-3 gap-8 mb-8">
           <div>
@@ -35,10 +32,7 @@ export const Footer = () => {
           <div>
             <h4 className="font-semibold mb-4">Contact</h4>
             <div className="space-y-3 text-sm">
-              <a href="mailto:info.services3m@gmail.com" className="flex items-center gap-2 opacity-80 hover:opacity-100 transition-opacity">
-                <Mail className="h-4 w-4" />
-                info.services3m@gmail.com
-              </a>
+              
               <p className="opacity-80">Nicolet, QC, Canada</p>
               <div className="pt-3">
                 <h5 className="font-semibold mb-2">Suivez-nous</h5>
@@ -56,6 +50,5 @@ export const Footer = () => {
           <p>© {currentYear} Services 3M - Tous droits réservés.</p>
         </div>
       </div>
-    </footer>
-  );
+    </footer>;
 };
