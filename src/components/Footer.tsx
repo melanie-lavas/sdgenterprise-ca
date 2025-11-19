@@ -47,7 +47,7 @@ export const Footer = () => {
         </div>
 
         <div className="border-t border-primary-foreground/20 pt-8 text-center text-sm opacity-80">
-          <p>© {currentYear} Services 3M - Tous droits réservés.</p>
+          
         </div>
       </div>
     </footer>;
