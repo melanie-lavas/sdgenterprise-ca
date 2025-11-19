@@ -6,52 +6,46 @@ import { Mail, MapPin, Clock } from "lucide-react";
 import { useState } from "react";
 import { useToast } from "@/hooks/use-toast";
 import { z } from "zod";
-
 const contactSchema = z.object({
   name: z.string().trim().min(1, "Le nom est requis").max(100, "Le nom doit contenir moins de 100 caractères"),
   email: z.string().trim().email("Adresse email invalide").max(255, "L'email doit contenir moins de 255 caractères"),
-  message: z.string().trim().min(10, "Le message doit contenir au moins 10 caractères").max(1000, "Le message doit contenir moins de 1000 caractères"),
+  message: z.string().trim().min(10, "Le message doit contenir au moins 10 caractères").max(1000, "Le message doit contenir moins de 1000 caractères")
 });
-
 export const Contact = () => {
-  const { toast } = useToast();
+  const {
+    toast
+  } = useToast();
   const [formData, setFormData] = useState({
     name: "",
     email: "",
     message: ""
   });
-
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
-    
     try {
       const validatedData = contactSchema.parse(formData);
-      
-      const mailtoLink = `mailto:info.services3m@gmail.com?subject=${encodeURIComponent(`Demande de soumission de ${validatedData.name}`)}&body=${encodeURIComponent(
-        `Nom: ${validatedData.name}\nEmail: ${validatedData.email}\n\nMessage:\n${validatedData.message}`
-      )}`;
-      
+      const mailtoLink = `mailto:info.services3m@gmail.com?subject=${encodeURIComponent(`Demande de soumission de ${validatedData.name}`)}&body=${encodeURIComponent(`Nom: ${validatedData.name}\nEmail: ${validatedData.email}\n\nMessage:\n${validatedData.message}`)}`;
       window.location.href = mailtoLink;
-      
       toast({
         title: "Merci pour votre demande!",
-        description: "Nous vous contacterons bientôt.",
+        description: "Nous vous contacterons bientôt."
       });
-      
-      setFormData({ name: "", email: "", message: "" });
+      setFormData({
+        name: "",
+        email: "",
+        message: ""
+      });
     } catch (error) {
       if (error instanceof z.ZodError) {
         toast({
           title: "Erreur de validation",
           description: error.errors[0].message,
-          variant: "destructive",
+          variant: "destructive"
         });
       }
     }
   };
-
-  return (
-    <section id="contact" className="py-20 bg-muted/30">
+  return <section id="contact" className="py-20 bg-muted/30">
       <div className="container">
         <div className="text-center mb-16">
           <h2 className="text-4xl font-bold mb-4">Contactez-nous</h2>
@@ -73,8 +67,8 @@ export const Contact = () => {
                     <Mail className="h-5 w-5 text-accent" />
                   </div>
                   <div>
-                    <p className="font-medium">Email</p>
-                    <p className="text-sm text-muted-foreground">info.services3m@gmail.com</p>
+                    <p className="font-medium">infoEmail</p>
+                    
                   </div>
                 </a>
 
@@ -112,30 +106,22 @@ export const Contact = () => {
             <CardContent>
               <form onSubmit={handleSubmit} className="space-y-4">
                 <div>
-                  <Input
-                    placeholder="Votre nom"
-                    value={formData.name}
-                    onChange={(e) => setFormData({ ...formData, name: e.target.value })}
-                    required
-                  />
+                  <Input placeholder="Votre nom" value={formData.name} onChange={e => setFormData({
+                  ...formData,
+                  name: e.target.value
+                })} required />
                 </div>
                 <div>
-                  <Input
-                    type="email"
-                    placeholder="Votre email"
-                    value={formData.email}
-                    onChange={(e) => setFormData({ ...formData, email: e.target.value })}
-                    required
-                  />
+                  <Input type="email" placeholder="Votre email" value={formData.email} onChange={e => setFormData({
+                  ...formData,
+                  email: e.target.value
+                })} required />
                 </div>
                 <div>
-                  <Textarea
-                    placeholder="Décrivez votre projet..."
-                    value={formData.message}
-                    onChange={(e) => setFormData({ ...formData, message: e.target.value })}
-                    rows={6}
-                    required
-                  />
+                  <Textarea placeholder="Décrivez votre projet..." value={formData.message} onChange={e => setFormData({
+                  ...formData,
+                  message: e.target.value
+                })} rows={6} required />
                 </div>
                 <Button type="submit" className="w-full" size="lg">
                   Envoyer ma demande
@@ -145,6 +131,5 @@ export const Contact = () => {
           </Card>
         </div>
       </div>
-    </section>
-  );
+    </section>;
 };
