@@ -9,7 +9,7 @@ export const Footer = () => {
             <div className="flex items-center gap-3 mb-4">
               <img src={logo} alt="Services 3M" className="h-12 w-12" />
               <div>
-                <h3 className="font-bold text-lg">SERVICES 3M</h3>
+                <h3 className="font-bold text-lg">SDG ENTREPRISE  </h3>
                 <p className="text-xs opacity-80">Services d'entretien extérieur</p>
               </div>
             </div>
