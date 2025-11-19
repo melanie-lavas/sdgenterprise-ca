@@ -16,7 +16,7 @@ export const Hero = () => {
     }} />
       <div className="container relative z-10 text-center space-y-8 py-20">
         <h1 className="text-5xl md:text-7xl font-bold mb-6 animate-fade-in">
-          SDG
+          SDG Entreprise 
         </h1>
         <p className="text-xl md:text-2xl mb-8 max-w-3xl mx-auto opacity-90">
           Votre expert en entretien et soins extérieurs. Découvrez nos services professionnels pour tous vos besoins.
