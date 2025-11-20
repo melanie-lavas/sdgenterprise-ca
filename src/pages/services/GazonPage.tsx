@@ -11,15 +11,15 @@ const GazonPage = () => {
   return (
     <div className="min-h-screen">
       <Helmet>
-        <title>Tonte de Gazon et Entretien de Pelouse Nicolet | Contrats Saisonniers | Services 3M</title>
-        <meta name="description" content="Service professionnel de tonte de gazon et entretien de pelouse à Nicolet. Contrats saisonniers, déchaumage, aération, fertilisation. Résultats impeccables garantis." />
+        <title>Tonte de Gazon et Entretien de Pelouse Nicolet | Contrats Saisonniers | SDG Entreprise</title>
+        <meta name="description" content="Service professionnel de tonte de gazon et entretien de pelouse à Nicolet. Contrats saisonniers, déchaumage, aération, fertilisation. ☎️ 819-313-8919" />
         <meta name="keywords" content="tonte gazon Nicolet, entretien pelouse Nicolet, contrat saisonnier gazon, déchaumage Nicolet, aération pelouse, fertilisation gazon, traitement mauvaises herbes, paysagiste Nicolet, entretien paysager" />
         <link rel="canonical" href="https://sdgenterprise.ca/services/gazon" />
         
         <meta property="og:type" content="website" />
         <meta property="og:url" content="https://sdgenterprise.ca/services/gazon" />
-        <meta property="og:title" content="Tonte de Gazon et Entretien Pelouse Nicolet | Services 3M" />
-        <meta property="og:description" content="Service professionnel de tonte et entretien de pelouse à Nicolet. Contrats saisonniers disponibles!" />
+        <meta property="og:title" content="Tonte de Gazon et Entretien Pelouse Nicolet | SDG Entreprise" />
+        <meta property="og:description" content="Service professionnel de tonte et entretien de pelouse à Nicolet. ☎️ 819-313-8919" />
         
         <script type="application/ld+json">
           {JSON.stringify({
@@ -28,8 +28,9 @@ const GazonPage = () => {
             "serviceType": "Tonte de Gazon et Entretien de Pelouse",
             "provider": {
               "@type": "LocalBusiness",
-              "name": "Services 3M",
-              "telephone": "",
+              "name": "SDG Entreprise",
+              "telephone": "819-313-8919",
+              "email": "info@sdgenterprise.ca",
               "address": {
                 "@type": "PostalAddress",
                 "addressLocality": "Nicolet",

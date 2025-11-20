@@ -11,15 +11,15 @@ const EmondagePage = () => {
   return (
     <div className="min-h-screen">
       <Helmet>
-        <title>Émondage et Élagage d'Arbres Nicolet | Services 3M Arboriculture</title>
-        <meta name="description" content="Service professionnel d'émondage et élagage d'arbres à Nicolet. Abattage sécuritaire, défrichage, élagage d'entretien. Arboristes certifiés et assurés. Soumission gratuite 24h." />
+        <title>Émondage et Élagage d'Arbres Nicolet | SDG Entreprise Arboriculture</title>
+        <meta name="description" content="Service professionnel d'émondage et élagage d'arbres à Nicolet. Abattage sécuritaire, défrichage, élagage d'entretien. Arboristes certifiés et assurés. ☎️ 819-313-8919" />
         <meta name="keywords" content="émondage Nicolet, élagage arbres Nicolet, abattage arbres, arboriste Nicolet, défrichage terrain, élagage professionnel, émondeur certifié, taille arbres Nicolet, déssouchage, haubanage arbres, service arboriculture" />
         <link rel="canonical" href="https://sdgenterprise.ca/services/emondage" />
         
         <meta property="og:type" content="website" />
         <meta property="og:url" content="https://sdgenterprise.ca/services/emondage" />
-        <meta property="og:title" content="Émondage et Élagage d'Arbres Nicolet | Services 3M" />
-        <meta property="og:description" content="Service professionnel d'émondage et élagage à Nicolet. Arboristes certifiés. Soumission gratuite!" />
+        <meta property="og:title" content="Émondage et Élagage d'Arbres Nicolet | SDG Entreprise" />
+        <meta property="og:description" content="Service professionnel d'émondage et élagage à Nicolet. Arboristes certifiés. ☎️ 819-313-8919" />
         
         <script type="application/ld+json">
           {JSON.stringify({
@@ -28,8 +28,9 @@ const EmondagePage = () => {
             "serviceType": "Émondage et Élagage d'Arbres",
             "provider": {
               "@type": "LocalBusiness",
-              "name": "Services 3M",
-              "telephone": "",
+              "name": "SDG Entreprise",
+              "telephone": "819-313-8919",
+              "email": "info@sdgenterprise.ca",
               "address": {
                 "@type": "PostalAddress",
                 "addressLocality": "Nicolet",

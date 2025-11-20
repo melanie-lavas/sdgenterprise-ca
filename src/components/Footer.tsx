@@ -1,5 +1,5 @@
 import logo from "@/assets/logo_final_corriger.png";
-import { Mail, Facebook } from "lucide-react";
+import { Phone, Mail, Facebook, MapPin, Clock } from "lucide-react";
 export const Footer = () => {
   const currentYear = new Date().getFullYear();
   return <footer className="bg-primary text-primary-foreground py-12">

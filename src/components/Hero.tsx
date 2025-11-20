@@ -1,6 +1,6 @@
 import { Button } from "@/components/ui/button";
-import { Mail } from "lucide-react";
-import heroImage from "@/assets/tondeuses-pont.jpg";
+import { Phone, Snowflake, Clock } from "lucide-react";
+import deneigementImage from "@/assets/service-deneigement.jpg";
 export const Hero = () => {
   const scrollToContact = () => {
     const element = document.getElementById("contact");
@@ -8,26 +8,54 @@ export const Hero = () => {
       behavior: "smooth"
     });
   };
-  return <section className="relative min-h-[600px] flex items-center justify-center bg-gradient-to-br from-primary to-primary/80 text-primary-foreground overflow-hidden">
-      <div className="absolute inset-0 opacity-10" style={{
-      backgroundImage: `url(${heroImage})`,
-      backgroundSize: "cover",
-      backgroundPosition: "center"
-    }} />
-      <div className="container relative z-10 text-center space-y-8 py-20">
-        <h1 className="text-5xl md:text-7xl font-bold mb-6 animate-fade-in">
-          SDG Entreprise 
-        </h1>
-        <p className="text-xl md:text-2xl mb-8 max-w-3xl mx-auto opacity-90">
-          Votre expert en entretien et soins extérieurs. Découvrez nos services professionnels pour tous vos besoins.
-        </p>
-        <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
-          <Button size="lg" variant="secondary" onClick={scrollToContact} className="text-lg px-8">
-            Soumission Gratuite
-          </Button>
-          <a href="mailto:info.services3m@gmail.com">
-            
-          </a>
+  return <section className="relative min-h-[700px] flex items-center justify-center overflow-hidden">
+      <div className="absolute inset-0">
+        <img 
+          src={deneigementImage} 
+          alt="Service de déneigement professionnel" 
+          className="w-full h-full object-cover"
+        />
+        <div className="absolute inset-0 bg-gradient-to-r from-primary/95 via-primary/85 to-primary/70" />
+      </div>
+      
+      <div className="container relative z-10 py-24">
+        <div className="max-w-3xl">
+          <div className="inline-flex items-center gap-2 bg-accent/20 backdrop-blur-sm px-4 py-2 rounded-full mb-6 border border-accent/30">
+            <Snowflake className="h-5 w-5 text-accent animate-pulse" />
+            <span className="text-sm font-semibold text-primary-foreground">Saison hivernale - Service 24/7</span>
+          </div>
+          
+          <h1 className="text-5xl md:text-7xl font-bold mb-6 text-primary-foreground leading-tight">
+            Déneigement Professionnel à Nicolet
+          </h1>
+          
+          <p className="text-xl md:text-2xl mb-8 text-primary-foreground/95 leading-relaxed">
+            Intervention rapide 24/7 pour votre déneigement résidentiel et commercial. 
+            Service complet d'entretien paysager toute l'année.
+          </p>
+          
+          <div className="flex flex-col sm:flex-row gap-4 mb-8">
+            <Button size="lg" variant="secondary" onClick={scrollToContact} className="text-lg px-8 shadow-lg hover:shadow-xl transition-shadow">
+              Demander une soumission
+            </Button>
+            <Button size="lg" variant="outline" asChild className="text-lg px-8 bg-primary-foreground/10 backdrop-blur-sm border-primary-foreground/30 text-primary-foreground hover:bg-primary-foreground/20">
+              <a href="tel:819-313-8919">
+                <Phone className="mr-2 h-5 w-5" />
+                819-313-8919
+              </a>
+            </Button>
+          </div>
+          
+          <div className="flex flex-wrap gap-6 text-primary-foreground/90">
+            <div className="flex items-center gap-2">
+              <Clock className="h-5 w-5 text-accent" />
+              <span className="text-sm font-medium">Disponible 24/7</span>
+            </div>
+            <div className="flex items-center gap-2">
+              <Snowflake className="h-5 w-5 text-accent" />
+              <span className="text-sm font-medium">Intervention rapide</span>
+            </div>
+          </div>
         </div>
       </div>
     </section>;

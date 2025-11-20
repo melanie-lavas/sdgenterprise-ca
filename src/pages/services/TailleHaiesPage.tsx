@@ -11,15 +11,15 @@ const TailleHaiesPage = () => {
   return (
     <div className="min-h-screen">
       <Helmet>
-        <title>Taille de Haies et Arbustes Nicolet | Service Professionnel | Services 3M</title>
-        <meta name="description" content="Service professionnel de taille de haies de cèdres et arbustes à Nicolet. Finitions impeccables, taille architecturale, nettoyage inclus. Experts en taille ornementale." />
+        <title>Taille de Haies et Arbustes Nicolet | Service Professionnel | SDG Entreprise</title>
+        <meta name="description" content="Service professionnel de taille de haies de cèdres et arbustes à Nicolet. Finitions impeccables, taille architecturale, nettoyage inclus. ☎️ 819-313-8919" />
         <meta name="keywords" content="taille haies Nicolet, taille haies cèdres, taille arbustes Nicolet, taille ornementale, mise en forme haies, paysagiste Nicolet, entretien haies, taille troènes" />
         <link rel="canonical" href="https://sdgenterprise.ca/services/taille-haies" />
         
         <meta property="og:type" content="website" />
         <meta property="og:url" content="https://sdgenterprise.ca/services/taille-haies" />
-        <meta property="og:title" content="Taille de Haies et Arbustes Nicolet | Services 3M" />
-        <meta property="og:description" content="Service professionnel de taille de haies et arbustes à Nicolet. Finitions impeccables!" />
+        <meta property="og:title" content="Taille de Haies et Arbustes Nicolet | SDG Entreprise" />
+        <meta property="og:description" content="Service professionnel de taille de haies et arbustes à Nicolet. ☎️ 819-313-8919" />
         
         <script type="application/ld+json">
           {JSON.stringify({
@@ -28,8 +28,9 @@ const TailleHaiesPage = () => {
             "serviceType": "Taille de Haies et Arbustes",
             "provider": {
               "@type": "LocalBusiness",
-              "name": "Services 3M",
-              "telephone": "",
+              "name": "SDG Entreprise",
+              "telephone": "819-313-8919",
+              "email": "info@sdgenterprise.ca",
               "address": {
                 "@type": "PostalAddress",
                 "addressLocality": "Nicolet",
