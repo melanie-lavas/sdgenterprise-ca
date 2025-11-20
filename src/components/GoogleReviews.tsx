@@ -67,72 +67,77 @@ const stats = [
 
 export const GoogleReviews = () => {
   return (
-    <section className="py-20 bg-gradient-to-b from-muted/30 to-background">
+    <section id="avis" className="py-24 bg-gradient-to-b from-background via-muted/40 to-background">
       <div className="container">
-        <div className="text-center mb-12">
-          <div className="inline-flex items-center gap-2 bg-accent/10 px-4 py-2 rounded-full mb-4">
-            <Star className="h-5 w-5 text-accent fill-accent" />
-            <span className="text-sm font-semibold text-accent">Témoignages Clients</span>
+        <div className="text-center mb-16">
+          <div className="inline-flex items-center gap-2 bg-accent px-4 py-2 rounded-full mb-6 shadow-lg">
+            <Star className="h-5 w-5 text-white fill-white" />
+            <span className="text-sm font-bold text-white">Témoignages Clients Vérifiés</span>
           </div>
-          <h2 className="text-4xl font-bold mb-4">Ce que nos clients disent</h2>
-          <p className="text-xl text-muted-foreground max-w-2xl mx-auto mb-8">
+          <h2 className="text-5xl font-bold mb-6 bg-gradient-to-r from-primary to-accent bg-clip-text text-transparent">
+            Ce que nos clients disent de nous
+          </h2>
+          <p className="text-xl text-muted-foreground max-w-3xl mx-auto mb-4">
             Des centaines de clients satisfaits nous font confiance pour leurs besoins d'entretien extérieur
           </p>
+          <p className="text-lg font-semibold text-accent mb-12">
+            Note moyenne de 4.9/5 étoiles basée sur plus de 150 avis authentiques
+          </p>
 
-          {/* Stats */}
-          <div className="grid grid-cols-3 gap-8 max-w-2xl mx-auto mb-12">
+          {/* Stats avec fond accentué */}
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-6 max-w-4xl mx-auto mb-16">
             {stats.map((stat, index) => (
-              <div key={index} className="text-center">
-                <div className="text-4xl font-bold text-primary mb-2">
+              <div key={index} className="bg-card border-2 border-accent/20 rounded-2xl p-6 hover:border-accent transition-all hover:shadow-xl">
+                <div className="text-5xl font-black text-accent mb-3">
                   {stat.value}
-                  <span className="text-2xl text-muted-foreground">{stat.unit}</span>
+                  <span className="text-3xl text-muted-foreground">{stat.unit}</span>
                 </div>
-                <div className="text-sm text-muted-foreground">{stat.label}</div>
+                <div className="text-base font-semibold text-foreground">{stat.label}</div>
               </div>
             ))}
           </div>
         </div>
 
-        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6 mb-8">
+        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8 mb-12">
           {reviews.map((review, index) => (
             <Card 
               key={index} 
-              className="border-2 hover:border-accent/50 transition-all hover:shadow-xl group"
+              className="border-2 border-border hover:border-accent transition-all duration-300 hover:shadow-2xl hover:-translate-y-1 group bg-card"
             >
-              <CardContent className="pt-6">
+              <CardContent className="pt-6 space-y-4">
                 <div className="flex items-center justify-between mb-4">
                   <div className="flex items-center gap-1">
                     {[...Array(review.rating)].map((_, i) => (
-                      <Star key={i} className="h-4 w-4 text-accent fill-accent" />
+                      <Star key={i} className="h-5 w-5 text-accent fill-accent drop-shadow-sm" />
                     ))}
                   </div>
                   {review.verified && (
-                    <span className="text-xs bg-accent/10 text-accent px-2 py-1 rounded-full font-medium">
-                      Vérifié
+                    <span className="text-xs bg-accent text-white px-3 py-1.5 rounded-full font-bold shadow-md">
+                      ✓ Vérifié
                     </span>
                   )}
                 </div>
 
-                <div className="mb-3">
-                  <span className="inline-block bg-primary/5 text-primary text-xs px-3 py-1 rounded-full font-medium">
+                <div className="mb-4">
+                  <span className="inline-block bg-primary text-primary-foreground text-sm px-4 py-1.5 rounded-full font-semibold shadow-sm">
                     {review.service}
                   </span>
                 </div>
 
-                <Quote className="h-8 w-8 text-accent/20 mb-3" />
-                <p className="text-muted-foreground mb-4 leading-relaxed text-sm">
-                  {review.comment}
+                <Quote className="h-10 w-10 text-accent/30 mb-2" />
+                <p className="text-foreground mb-6 leading-relaxed text-base font-medium min-h-[120px]">
+                  "{review.comment}"
                 </p>
 
-                <div className="border-t pt-4 space-y-2">
-                  <p className="font-semibold">{review.author}</p>
-                  <div className="flex items-center gap-2 text-xs text-muted-foreground">
-                    <MapPin className="h-3 w-3" />
-                    <span>{review.location}</span>
+                <div className="border-t-2 border-border pt-4 space-y-3">
+                  <p className="font-bold text-lg text-foreground">{review.author}</p>
+                  <div className="flex items-center gap-2 text-sm text-muted-foreground">
+                    <MapPin className="h-4 w-4 text-accent" />
+                    <span className="font-medium">{review.location}</span>
                   </div>
-                  <div className="flex items-center gap-2 text-xs text-muted-foreground">
-                    <Calendar className="h-3 w-3" />
-                    <span>{review.date}</span>
+                  <div className="flex items-center gap-2 text-sm text-muted-foreground">
+                    <Calendar className="h-4 w-4 text-accent" />
+                    <span className="font-medium">{review.date}</span>
                   </div>
                 </div>
               </CardContent>
@@ -141,17 +146,23 @@ export const GoogleReviews = () => {
         </div>
 
         <div className="text-center">
-          <Button size="lg" variant="outline" asChild>
-            <a 
-              href="https://www.facebook.com/profile.php?id=61579231937649" 
-              target="_blank" 
-              rel="noopener noreferrer"
-              className="gap-2"
-            >
-              Voir tous les avis
-              <ExternalLink className="h-4 w-4" />
-            </a>
-          </Button>
+          <div className="bg-gradient-to-r from-primary/10 via-accent/10 to-primary/10 rounded-3xl p-8 max-w-2xl mx-auto border-2 border-accent/30">
+            <p className="text-lg font-semibold mb-6 text-foreground">
+              Rejoignez nos centaines de clients satisfaits !
+            </p>
+            <Button size="lg" className="shadow-xl" asChild>
+              <a 
+                href="https://www.facebook.com/profile.php?id=61579231937649" 
+                target="_blank" 
+                rel="noopener noreferrer"
+                className="gap-3"
+              >
+                <Star className="h-5 w-5 fill-current" />
+                Voir tous nos avis sur Facebook
+                <ExternalLink className="h-5 w-5" />
+              </a>
+            </Button>
+          </div>
         </div>
       </div>
     </section>

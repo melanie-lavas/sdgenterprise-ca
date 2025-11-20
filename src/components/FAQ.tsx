@@ -118,25 +118,33 @@ const faqCategories = [
 
 export const FAQ = () => {
   return (
-    <section id="faq" className="py-20 bg-gradient-to-b from-background to-muted/30">
+    <section id="faq" className="py-24 bg-gradient-to-b from-muted/40 via-background to-muted/20">
       <div className="container">
-        <div className="text-center mb-16">
-          <div className="inline-flex items-center gap-2 bg-accent/10 px-4 py-2 rounded-full mb-4">
-            <HelpCircle className="h-5 w-5 text-accent" />
-            <span className="text-sm font-semibold text-accent">FAQ</span>
+        <div className="text-center mb-20">
+          <div className="inline-flex items-center gap-2 bg-accent px-4 py-2 rounded-full mb-6 shadow-lg">
+            <HelpCircle className="h-5 w-5 text-white" />
+            <span className="text-sm font-bold text-white">Questions Fréquentes</span>
           </div>
-          <h2 className="text-4xl font-bold mb-4">Questions Fréquentes</h2>
-          <p className="text-xl text-muted-foreground max-w-2xl mx-auto">
+          <h2 className="text-5xl font-bold mb-6 bg-gradient-to-r from-primary to-accent bg-clip-text text-transparent">
+            Toutes vos réponses en un clic
+          </h2>
+          <p className="text-xl text-muted-foreground max-w-3xl mx-auto mb-2">
             Tout ce que vous devez savoir sur nos services d'entretien extérieur
+          </p>
+          <p className="text-lg font-semibold text-accent">
+            Plus de 20 questions répondues pour vous guider
           </p>
         </div>
 
-        <div className="max-w-4xl mx-auto space-y-12">
+        <div className="max-w-5xl mx-auto space-y-16">
           {faqCategories.map((category, catIndex) => (
-            <div key={catIndex}>
-              <h3 className="text-2xl font-bold mb-6 flex items-center gap-3">
-                <div className="w-8 h-1 bg-accent rounded-full" />
+            <div key={catIndex} className="bg-card/50 rounded-3xl p-8 border-2 border-border shadow-lg">
+              <h3 className="text-3xl font-black mb-8 flex items-center gap-4 text-foreground">
+                <div className="w-12 h-2 bg-gradient-to-r from-primary to-accent rounded-full" />
                 {category.category}
+                <span className="text-sm font-semibold bg-accent/20 text-accent px-3 py-1 rounded-full ml-auto">
+                  {category.questions.length} questions
+                </span>
               </h3>
               
               <Accordion type="single" collapsible className="space-y-4">
@@ -144,13 +152,19 @@ export const FAQ = () => {
                   <AccordionItem
                     key={index}
                     value={`item-${catIndex}-${index}`}
-                    className="bg-card border-2 rounded-xl px-6 hover:border-accent/50 transition-all hover:shadow-lg"
+                    className="bg-background border-2 border-border rounded-2xl px-8 hover:border-accent transition-all duration-300 hover:shadow-xl data-[state=open]:border-accent data-[state=open]:bg-accent/5"
                   >
-                    <AccordionTrigger className="text-lg font-semibold hover:no-underline py-5 text-left">
-                      {faq.question}
+                    <AccordionTrigger className="text-lg font-bold hover:no-underline py-6 text-left text-foreground hover:text-accent transition-colors">
+                      <span className="flex items-start gap-3">
+                        <span className="text-accent font-black min-w-[24px]">Q{index + 1}.</span>
+                        <span>{faq.question}</span>
+                      </span>
                     </AccordionTrigger>
-                    <AccordionContent className="text-muted-foreground leading-relaxed pb-5">
-                      {faq.answer}
+                    <AccordionContent className="text-foreground leading-relaxed pb-6 pt-2 text-base border-t border-border/50 mt-2">
+                      <div className="pl-9">
+                        <span className="font-semibold text-accent">Réponse: </span>
+                        {faq.answer}
+                      </div>
                     </AccordionContent>
                   </AccordionItem>
                 ))}
@@ -159,27 +173,31 @@ export const FAQ = () => {
           ))}
         </div>
 
-        <div className="mt-16 text-center">
-          <div className="bg-muted/50 rounded-2xl p-8 max-w-3xl mx-auto border-2">
-            <HelpCircle className="h-12 w-12 text-accent mx-auto mb-4" />
-            <h3 className="text-2xl font-bold mb-4">Une autre question?</h3>
-            <p className="text-muted-foreground mb-6">
-              Notre équipe est là pour répondre à toutes vos questions. N'hésitez pas à nous contacter!
+        <div className="mt-20 text-center">
+          <div className="bg-gradient-to-br from-primary/10 via-accent/10 to-primary/10 rounded-3xl p-12 max-w-4xl mx-auto border-2 border-accent/30 shadow-2xl">
+            <HelpCircle className="h-16 w-16 text-accent mx-auto mb-6 drop-shadow-lg" />
+            <h3 className="text-3xl font-black mb-4 text-foreground">Vous n'avez pas trouvé votre réponse?</h3>
+            <p className="text-lg text-muted-foreground mb-8 max-w-2xl mx-auto">
+              Notre équipe d'experts est disponible pour répondre à toutes vos questions personnalisées. 
+              Contactez-nous dès maintenant pour une assistance rapide et professionnelle!
             </p>
             <div className="flex flex-wrap gap-4 justify-center">
-              <Button size="lg" asChild>
-                <a href="tel:819-313-8919" className="gap-2">
-                  <Phone className="h-4 w-4" />
+              <Button size="lg" className="text-lg px-8 py-6 shadow-xl" asChild>
+                <a href="tel:819-313-8919" className="gap-3">
+                  <Phone className="h-5 w-5" />
                   819-313-8919
                 </a>
               </Button>
-              <Button size="lg" variant="outline" asChild>
-                <Link to="/#contact" className="gap-2">
-                  <Mail className="h-4 w-4" />
-                  Nous écrire
+              <Button size="lg" variant="outline" className="text-lg px-8 py-6 border-2 shadow-xl" asChild>
+                <Link to="/#contact" className="gap-3">
+                  <Mail className="h-5 w-5" />
+                  Formulaire de contact
                 </Link>
               </Button>
             </div>
+            <p className="text-sm text-muted-foreground mt-6 font-medium">
+              Réponse garantie en moins de 24h • Service disponible 7j/7
+            </p>
           </div>
         </div>
       </div>
