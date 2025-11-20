@@ -2,7 +2,7 @@ import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
-import { Check, Clock, Facebook } from "lucide-react";
+import { Check, Clock, Phone, Facebook } from "lucide-react";
 import deneigementImage from "@/assets/service-deneigement.jpg";
 import { Link } from "react-router-dom";
 import { Helmet } from "react-helmet-async";
@@ -11,15 +11,15 @@ const DeneigementPage = () => {
   return (
     <div className="min-h-screen">
       <Helmet>
-        <title>Déneigement Résidentiel et Commercial Nicolet | Service 24/7 | Services 3M</title>
-        <meta name="description" content="Service de déneigement professionnel à Nicolet. Déneigement résidentiel, commercial et urgence 24/7. Intervention rapide après tempête. Contrats saisonniers disponibles." />
+        <title>Déneigement Résidentiel et Commercial Nicolet | Service 24/7 | SDG Entreprise</title>
+        <meta name="description" content="Service de déneigement professionnel à Nicolet. Déneigement résidentiel, commercial et urgence 24/7. Intervention rapide après tempête. ☎️ 819-313-8919" />
         <meta name="keywords" content="déneigement Nicolet, déneigement résidentiel, déneigement commercial, déneigement urgence 24/7, contrat déneigement saisonnier, épandage sel, déneigement toiture, service hiver Nicolet" />
         <link rel="canonical" href="https://sdgenterprise.ca/services/deneigement" />
         
         <meta property="og:type" content="website" />
         <meta property="og:url" content="https://sdgenterprise.ca/services/deneigement" />
-        <meta property="og:title" content="Déneigement 24/7 Nicolet | Services 3M" />
-        <meta property="og:description" content="Service de déneigement professionnel à Nicolet. Urgence 24/7. Contrats saisonniers disponibles!" />
+        <meta property="og:title" content="Déneigement 24/7 Nicolet | SDG Entreprise" />
+        <meta property="og:description" content="Service de déneigement professionnel à Nicolet. Urgence 24/7. ☎️ 819-313-8919" />
         
         <script type="application/ld+json">
           {JSON.stringify({
@@ -28,8 +28,9 @@ const DeneigementPage = () => {
             "serviceType": "Déneigement",
             "provider": {
               "@type": "LocalBusiness",
-              "name": "Services 3M",
-              "telephone": "",
+              "name": "SDG Entreprise",
+              "telephone": "819-313-8919",
+              "email": "info@sdgenterprise.ca",
               "address": {
                 "@type": "PostalAddress",
                 "addressLocality": "Nicolet",
@@ -72,8 +73,8 @@ const DeneigementPage = () => {
             <div className="grid lg:grid-cols-2 gap-12 items-center">
               <div>
                 <h2 className="text-3xl font-bold mb-6">Déneigement professionnel et rapide</h2>
-                <p className="text-lg text-muted-foreground mb-6">
-                  L'hiver au Québec peut être rigoureux, mais avec SDG Déneigement, vous n'avez plus à vous inquiéter. Notre équipe intervient rapidement pour dégager vos entrées, stationnements et toitures, garantissant votre sécurité et votre confort durant toute la saison hivernale.
+                 <p className="text-lg text-muted-foreground mb-6">
+                  L'hiver au Québec peut être rigoureux, mais avec SDG Entreprise, vous n'avez plus à vous inquiéter. Notre équipe intervient rapidement pour dégager vos entrées, stationnements et toitures, garantissant votre sécurité et votre confort durant toute la saison hivernale.
                 </p>
                 <p className="text-lg text-muted-foreground mb-8">
                   Disponibles 24/7 pour les appels d'urgence, nous sommes votre partenaire de confiance pour affronter l'hiver en toute sérénité.
@@ -81,6 +82,12 @@ const DeneigementPage = () => {
                 <div className="flex flex-wrap gap-4">
                   <Button size="lg" asChild>
                     <Link to="/#contact">Obtenir une soumission</Link>
+                  </Button>
+                  <Button size="lg" variant="outline" asChild>
+                    <a href="tel:819-313-8919">
+                      <Phone className="mr-2 h-4 w-4" />
+                      819-313-8919
+                    </a>
                   </Button>
                   <Button size="lg" variant="outline" asChild>
                     <a href="https://www.facebook.com/profile.php?id=61579231937649" target="_blank" rel="noopener noreferrer">
@@ -124,7 +131,7 @@ const DeneigementPage = () => {
         {/* Why Choose Us */}
         <section className="py-16 bg-muted/30">
           <div className="container">
-            <h2 className="text-3xl font-bold text-center mb-12">Pourquoi choisir SDG Déneigement ?</h2>
+            <h2 className="text-3xl font-bold text-center mb-12">Pourquoi choisir SDG Entreprise ?</h2>
             <div className="grid md:grid-cols-3 gap-8">
               <Card>
                 <CardContent className="p-6">
