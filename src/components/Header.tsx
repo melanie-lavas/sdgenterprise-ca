@@ -28,6 +28,9 @@ export const Header = () => {
           <Link to="/#services" className="text-sm font-medium hover:text-primary transition-colors">
             Services
           </Link>
+          <Link to="/zone-desservie" className="text-sm font-medium hover:text-primary transition-colors">
+            Zone desservie
+          </Link>
           <Link to="/#about" className="text-sm font-medium hover:text-primary transition-colors">
             À propos
           </Link>
@@ -68,6 +71,9 @@ export const Header = () => {
           <nav className="container py-4 flex flex-col gap-4">
             <Link to="/#services" onClick={() => setIsOpen(false)} className="text-sm font-medium hover:text-primary transition-colors">
               Services
+            </Link>
+            <Link to="/zone-desservie" onClick={() => setIsOpen(false)} className="text-sm font-medium hover:text-primary transition-colors">
+              Zone desservie
             </Link>
             <Link to="/#about" onClick={() => setIsOpen(false)} className="text-sm font-medium hover:text-primary transition-colors">
               À propos
