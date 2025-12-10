@@ -5,6 +5,27 @@ import { Link } from "react-router-dom";
 
 const services = [
   {
+    icon: TreePine,
+    title: "SDG Élagage & Émondage",
+    description: "Service professionnel d'élagage et d'émondage d'arbres pour la santé et l'esthétique de vos arbres.",
+    features: ["Élagage d'arbres", "Émondage professionnel", "Taille de formation", "Entretien préventif"],
+    link: "/services/emondage"
+  },
+  {
+    icon: Scissors,
+    title: "SDG Abattage",
+    description: "Abattage d'arbres sécuritaire, défrichage rapide et déssouchage professionnel.",
+    features: ["Abattage d'arbres", "Défrichage", "Déssouchage", "Évacuation débris"],
+    link: "/services/abattage"
+  },
+  {
+    icon: Sprout,
+    title: "SDG Taille de Haies",
+    description: "Service de taille de haies professionnel pour un entretien impeccable de vos espaces verts.",
+    features: ["Taille professionnelle", "Finition soignée", "Nettoyage inclus"],
+    link: "/services/taille-haies"
+  },
+  {
     icon: Sprout,
     title: "SDG Gazon",
     description: "Service professionnel de tonte de pelouse, contrats saisonniers, déchaumage, semences et traitements.",
@@ -17,20 +38,6 @@ const services = [
     description: "Service rapide et fiable pour vos entrées, stationnements et toitures. Appels d'urgence disponibles.",
     features: ["Allées", "Trottoirs", "Toitures", "Appel d'urgence"],
     link: "/services/deneigement"
-  },
-  {
-    icon: Scissors,
-    title: "SDG Taille Haies",
-    description: "Service de taille de haies professionnel pour un entretien impeccable de vos espaces verts.",
-    features: ["Taille professionnelle", "Finition soignée", "Nettoyage inclus"],
-    link: "/services/taille-haies"
-  },
-  {
-    icon: TreePine,
-    title: "SDG Émondage & Élagage",
-    description: "Abattage d'arbres, défrichage rapide et élagage professionnel pour la sécurité de votre propriété.",
-    features: ["Abattage d'arbres", "Défrichage", "Élagage", "Déssouchage"],
-    link: "/services/emondage"
   },
   {
     icon: Home,

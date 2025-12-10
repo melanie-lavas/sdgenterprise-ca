@@ -9,6 +9,7 @@ import { DidYouKnow } from "@/components/DidYouKnow";
 import { FAQ } from "@/components/FAQ";
 import { Contact } from "@/components/Contact";
 import { Footer } from "@/components/Footer";
+import { FloatingCallButton } from "@/components/FloatingCallButton";
 import { Helmet } from "react-helmet-async";
 
 const Index = () => {
@@ -77,6 +78,7 @@ const Index = () => {
         <Contact />
       </main>
       <Footer />
+      <FloatingCallButton />
     </div>
   );
 };
