@@ -31,6 +31,9 @@ export const Header = () => {
           <Link to="/zone-desservie" className="text-sm font-medium hover:text-primary transition-colors">
             Zone desservie
           </Link>
+          <Link to="/faq" className="text-sm font-medium hover:text-primary transition-colors">
+            FAQ
+          </Link>
           <Link to="/#about" className="text-sm font-medium hover:text-primary transition-colors">
             À propos
           </Link>
@@ -74,6 +77,9 @@ export const Header = () => {
             </Link>
             <Link to="/zone-desservie" onClick={() => setIsOpen(false)} className="text-sm font-medium hover:text-primary transition-colors">
               Zone desservie
+            </Link>
+            <Link to="/faq" onClick={() => setIsOpen(false)} className="text-sm font-medium hover:text-primary transition-colors">
+              FAQ
             </Link>
             <Link to="/#about" onClick={() => setIsOpen(false)} className="text-sm font-medium hover:text-primary transition-colors">
               À propos
