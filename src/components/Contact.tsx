@@ -66,7 +66,7 @@ export const Contact = () => {
             Réponse garantie en moins de 24 heures
           </p>
           <p className="text-lg font-semibold text-accent">
-            Service d'urgence disponible 24/7 pour le déneigement
+            Élagage • Émondage • Taille de haies • Entretien de gazon
           </p>
         </div>
 
@@ -85,9 +85,9 @@ export const Contact = () => {
                     <Phone className="h-7 w-7 text-white" />
                   </div>
                   <div className="flex-1">
-                    <p className="font-bold text-lg text-foreground">Téléphone d'urgence 24/7</p>
+                    <p className="font-bold text-lg text-foreground">Téléphone</p>
                     <p className="text-xl font-black text-accent">819-313-8919</p>
-                    <p className="text-xs text-muted-foreground">Cliquez pour appeler immédiatement</p>
+                    <p className="text-xs text-muted-foreground">Cliquez pour appeler</p>
                   </div>
                 </a>
 
@@ -128,12 +128,6 @@ export const Contact = () => {
                         <span>Samedi et Dimanche:</span>
                         <span className="text-muted-foreground">Fermé</span>
                       </p>
-                      <div className="pt-3 mt-3 border-t-2 border-accent/20">
-                        <p className="text-accent font-black text-lg flex items-center gap-2">
-                          <span className="inline-block w-3 h-3 bg-accent rounded-full animate-pulse"></span>
-                          Déneigement d'urgence: 24/7
-                        </p>
-                      </div>
                     </div>
                   </div>
                 </div>
@@ -182,10 +176,10 @@ export const Contact = () => {
                       <SelectValue placeholder="Sélectionnez un service *" />
                     </SelectTrigger>
                     <SelectContent>
-                      <SelectItem value="deneigement">Déneigement</SelectItem>
-                      <SelectItem value="gazon">Tonte de gazon</SelectItem>
-                      <SelectItem value="emondage">Émondage & Élagage</SelectItem>
+                      <SelectItem value="emondage">Élagage & Émondage</SelectItem>
+                      <SelectItem value="abattage">Abattage d'arbres</SelectItem>
                       <SelectItem value="taille-haies">Taille de haies</SelectItem>
+                      <SelectItem value="gazon">Tonte de gazon</SelectItem>
                       <SelectItem value="gouttieres">Nettoyage de gouttières</SelectItem>
                       <SelectItem value="autre">Autre service</SelectItem>
                     </SelectContent>
