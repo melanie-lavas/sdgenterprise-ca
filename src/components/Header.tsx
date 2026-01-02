@@ -20,7 +20,7 @@ export const Header = () => {
           <img src={logo} alt="SDG Entreprise" className="h-12 w-12" />
           <div className="flex flex-col">
             <span className="font-bold text-xl">SDG ENTREPRISE</span>
-            <span className="text-xs text-muted-foreground">Entretien & Déneigement</span>
+            <span className="text-xs text-muted-foreground">Entretien d'espaces verts</span>
           </div>
         </Link>
 

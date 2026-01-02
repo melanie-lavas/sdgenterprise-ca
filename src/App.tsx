@@ -14,7 +14,7 @@ import Services from "./pages/dashboard/Services";
 import EmployeeHandbook from "./pages/dashboard/EmployeeHandbook";
 import ManuelEmployes from "./pages/ManuelEmployes";
 import GazonPage from "./pages/services/GazonPage";
-import DeneigementPage from "./pages/services/DeneigementPage";
+
 import TailleHaiesPage from "./pages/services/TailleHaiesPage";
 import EmondagePage from "./pages/services/EmondagePage";
 import GouttieresPage from "./pages/services/GouttieresPage";
@@ -40,7 +40,7 @@ const App = () => (
           <Route path="/dashboard/services" element={<Services />} />
           <Route path="/dashboard/handbook" element={<EmployeeHandbook />} />
           <Route path="/services/gazon" element={<GazonPage />} />
-          <Route path="/services/deneigement" element={<DeneigementPage />} />
+          
           <Route path="/services/taille-haies" element={<TailleHaiesPage />} />
           <Route path="/services/emondage" element={<EmondagePage />} />
           <Route path="/services/gouttieres" element={<GouttieresPage />} />

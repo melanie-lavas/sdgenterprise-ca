@@ -1,6 +1,6 @@
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
-import { Sprout, Snowflake, Scissors, TreePine, Home } from "lucide-react";
+import { Sprout, Scissors, TreePine, Home } from "lucide-react";
 import { Link } from "react-router-dom";
 
 const services = [
@@ -31,13 +31,6 @@ const services = [
     description: "Service professionnel de tonte de pelouse, contrats saisonniers, déchaumage, semences et traitements.",
     features: ["Contrats saisonniers", "Déchaumage", "Semences", "Traitements"],
     link: "/services/gazon"
-  },
-  {
-    icon: Snowflake,
-    title: "SDG Déneigement",
-    description: "Service rapide et fiable pour vos entrées, stationnements et toitures. Appels d'urgence disponibles.",
-    features: ["Allées", "Trottoirs", "Toitures", "Appel d'urgence"],
-    link: "/services/deneigement"
   },
   {
     icon: Home,
