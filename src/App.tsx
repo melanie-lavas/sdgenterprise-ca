@@ -20,6 +20,7 @@ import EmondagePage from "./pages/services/EmondagePage";
 import GouttieresPage from "./pages/services/GouttieresPage";
 import ZoneDesserviePage from "./pages/services/ZoneDesserviePage";
 import AbattagePage from "./pages/services/AbattagePage";
+import FAQPage from "./pages/FAQPage";
 
 const queryClient = new QueryClient();
 
@@ -46,6 +47,7 @@ const App = () => (
           <Route path="/services/gouttieres" element={<GouttieresPage />} />
           <Route path="/zone-desservie" element={<ZoneDesserviePage />} />
           <Route path="/services/abattage" element={<AbattagePage />} />
+          <Route path="/faq" element={<FAQPage />} />
           {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
           <Route path="*" element={<NotFound />} />
         </Routes>
