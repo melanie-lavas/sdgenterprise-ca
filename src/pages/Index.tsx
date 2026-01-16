@@ -16,32 +16,32 @@ const Index = () => {
   return (
     <div className="min-h-screen">
       <Helmet>
-        <title>Élagage et Émondage Nicolet | SDG Entreprise - Service Professionnel d'Arbres</title>
-        <meta name="description" content="Spécialiste en élagage et émondage d'arbres à Nicolet. Service professionnel d'entretien d'arbres, taille, abattage sécuritaire. Équipe certifiée, soumission gratuite. ☎️ 819-313-8919" />
-        <meta name="keywords" content="élagage Nicolet, émondage Nicolet, émondage arbres, élagage arbres, taille arbres Nicolet, abattage arbres Nicolet, arboriculture Nicolet, entretien arbres, élagage professionnel, émondage professionnel, SDG Entreprise, Centre-du-Québec" />
+        <title>Tonte de Pelouse & Élagage Nicolet | SDG Entreprise - Entretien Paysager</title>
+        <meta name="description" content="Service de tonte de pelouse, élagage, émondage et taille de haies à Nicolet. Entretien paysager professionnel, contrats saisonniers disponibles. Équipe certifiée. ☎️ 819-313-8919 Soumission gratuite!" />
+        <meta name="keywords" content="tonte de pelouse Nicolet, tonte gazon Nicolet, élagage Nicolet, émondage Nicolet, taille de haies Nicolet, entretien paysager Nicolet, entretien pelouse, coupe gazon, paysagiste Nicolet, service pelouse, élagage arbres, émondage arbres, taille arbres, abattage arbres, SDG Entreprise, Centre-du-Québec" />
         <link rel="canonical" href="https://sdgenterprise.ca" />
         
         <meta property="og:type" content="website" />
         <meta property="og:url" content="https://sdgenterprise.ca" />
-        <meta property="og:title" content="Élagage et Émondage Nicolet | SDG Entreprise - Experts en Arbres" />
-        <meta property="og:description" content="Spécialiste en élagage et émondage d'arbres à Nicolet. Service professionnel, équipe certifiée, soumission gratuite. ☎️ 819-313-8919" />
+        <meta property="og:title" content="Tonte de Pelouse & Élagage Nicolet | SDG Entreprise" />
+        <meta property="og:description" content="Service de tonte de pelouse, élagage, émondage et taille de haies à Nicolet. Soumission gratuite! ☎️ 819-313-8919" />
         <meta property="og:image" content="https://sdgenterprise.ca/og-image.jpg" />
         <meta property="og:locale" content="fr_CA" />
-        <meta property="og:site_name" content="SDG Entreprise - Élagage et Émondage" />
+        <meta property="og:site_name" content="SDG Entreprise - Entretien Paysager" />
         
         <meta name="twitter:card" content="summary_large_image" />
-        <meta name="twitter:title" content="Élagage et Émondage Nicolet | SDG Entreprise" />
-        <meta name="twitter:description" content="Spécialiste en élagage et émondage d'arbres à Nicolet. Service professionnel. ☎️ 819-313-8919" />
+        <meta name="twitter:title" content="Tonte de Pelouse & Élagage Nicolet | SDG Entreprise" />
+        <meta name="twitter:description" content="Service de tonte de pelouse, élagage, émondage et taille de haies à Nicolet. ☎️ 819-313-8919" />
         
         <script type="application/ld+json">
           {JSON.stringify({
             "@context": "https://schema.org",
             "@type": "LocalBusiness",
-            "name": "SDG Entreprise - Élagage et Émondage",
+            "name": "SDG Entreprise - Entretien Paysager",
             "image": "https://sdgenterprise.ca/logo.png",
             "telephone": "819-313-8919",
             "email": "info@sdgenterprise.ca",
-            "description": "Spécialiste en élagage et émondage d'arbres à Nicolet. Service professionnel.",
+            "description": "Service de tonte de pelouse, élagage, émondage et taille de haies à Nicolet. Entretien paysager professionnel.",
             "address": {
               "@type": "PostalAddress",
               "addressLocality": "Nicolet",
@@ -52,9 +52,12 @@ const Index = () => {
             "priceRange": "$$",
             "areaServed": "Nicolet",
             "serviceType": [
+              "Tonte de pelouse",
+              "Tonte de gazon",
               "Élagage d'arbres",
               "Émondage professionnel",
-              "Taille d'arbres",
+              "Taille de haies",
+              "Entretien paysager",
               "Abattage sécuritaire"
             ],
             "aggregateRating": {
