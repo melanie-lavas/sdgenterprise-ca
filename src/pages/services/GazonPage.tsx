@@ -11,25 +11,26 @@ const GazonPage = () => {
   return (
     <div className="min-h-screen">
       <Helmet>
-        <title>Tonte de Gazon et Entretien de Pelouse Nicolet | Contrats Saisonniers | SDG Entreprise</title>
-        <meta name="description" content="Service professionnel de tonte de gazon et entretien de pelouse à Nicolet. Contrats saisonniers, déchaumage, aération, fertilisation. ☎️ 819-313-8919" />
-        <meta name="keywords" content="tonte gazon Nicolet, entretien pelouse Nicolet, contrat saisonnier gazon, déchaumage Nicolet, aération pelouse, fertilisation gazon, traitement mauvaises herbes, paysagiste Nicolet, entretien paysager" />
+        <title>Tonte de Pelouse Nicolet | Tonte Gazon Professionnel | SDG Entreprise</title>
+        <meta name="description" content="🌱 Tonte de pelouse professionnelle à Nicolet. Contrats saisonniers, déchaumage, aération, fertilisation. Service résidentiel et commercial. ☎️ 819-313-8919 Soumission GRATUITE!" />
+        <meta name="keywords" content="tonte de pelouse Nicolet, tonte pelouse Nicolet, tonte gazon Nicolet, coupe gazon Nicolet, entretien pelouse Nicolet, contrat tonte saisonnier, déchaumage Nicolet, aération pelouse Nicolet, fertilisation gazon, paysagiste Nicolet, entretien paysager Nicolet, service pelouse résidentiel, tonte commerciale Nicolet" />
         <link rel="canonical" href="https://sdgenterprise.ca/services/gazon" />
         
         <meta property="og:type" content="website" />
         <meta property="og:url" content="https://sdgenterprise.ca/services/gazon" />
-        <meta property="og:title" content="Tonte de Gazon et Entretien Pelouse Nicolet | SDG Entreprise" />
-        <meta property="og:description" content="Service professionnel de tonte et entretien de pelouse à Nicolet. ☎️ 819-313-8919" />
+        <meta property="og:title" content="Tonte de Pelouse Nicolet | Tonte Gazon | SDG Entreprise" />
+        <meta property="og:description" content="Tonte de pelouse professionnelle à Nicolet. Contrats saisonniers disponibles. ☎️ 819-313-8919" />
         
         <script type="application/ld+json">
           {JSON.stringify({
             "@context": "https://schema.org",
             "@type": "Service",
-            "serviceType": "Tonte de Gazon et Entretien de Pelouse",
+            "serviceType": "Tonte de Pelouse",
+            "name": "Tonte de Pelouse et Entretien de Gazon",
             "provider": {
               "@type": "LocalBusiness",
               "name": "SDG Entreprise",
-              "telephone": "819-313-8919",
+              "telephone": "+1-819-313-8919",
               "email": "info@sdgenterprise.ca",
               "address": {
                 "@type": "PostalAddress",
@@ -38,8 +39,16 @@ const GazonPage = () => {
                 "addressCountry": "CA"
               }
             },
-            "areaServed": "Nicolet",
-            "description": "Service professionnel de tonte de gazon et entretien de pelouse avec contrats saisonniers à Nicolet"
+            "areaServed": ["Nicolet", "Bécancour", "Trois-Rivières", "Centre-du-Québec"],
+            "description": "Service professionnel de tonte de pelouse et entretien de gazon avec contrats saisonniers à Nicolet",
+            "offers": {
+              "@type": "Offer",
+              "availability": "https://schema.org/InStock",
+              "priceSpecification": {
+                "@type": "PriceSpecification",
+                "priceCurrency": "CAD"
+              }
+            }
           })}
         </script>
       </Helmet>
