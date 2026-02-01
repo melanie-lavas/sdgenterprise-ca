@@ -41,7 +41,7 @@ const Index = () => {
             "name": "SDG Entreprise - Tonte de Pelouse & Élagage",
             "image": "https://sdgenterprise.ca/logo.png",
             "telephone": "+1-819-313-8919",
-            "email": "info@sdgenterprise.ca",
+            "email": "sdggazoninc@gmail.com",
             "description": "Service professionnel de tonte de pelouse, élagage, émondage d'arbres et taille de haies à Nicolet.",
             "address": {
               "@type": "PostalAddress",

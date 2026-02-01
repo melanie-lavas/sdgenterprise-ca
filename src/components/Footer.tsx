@@ -62,7 +62,7 @@ export const Footer = () => {
             <h4 className="font-semibold mb-4">Contact</h4>
             <div className="space-y-3 text-sm">
               <p className="opacity-80">Nicolet, QC, Canada</p>
-              <p className="opacity-80">info@sdgenterprise.ca</p>
+              <p className="opacity-80">sdggazoninc@gmail.com</p>
               <p className="opacity-80">819-313-8919</p>
               <div className="pt-3">
                 <h5 className="font-semibold mb-2">Suivez-nous</h5>
