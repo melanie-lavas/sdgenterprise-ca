@@ -29,7 +29,7 @@ export const Contact = () => {
     e.preventDefault();
     try {
       const validatedData = contactSchema.parse(formData);
-      const mailtoLink = `mailto:info@sdgenterprise.ca?subject=${encodeURIComponent(`Demande de soumission - ${validatedData.service}`)}&body=${encodeURIComponent(`Nom: ${validatedData.name}\nEmail: ${validatedData.email}\nTéléphone: ${validatedData.phone}\nService demandé: ${validatedData.service}\n\nMessage:\n${validatedData.message}`)}`;
+      const mailtoLink = `mailto:sdggazoninc@gmail.com?subject=${encodeURIComponent(`Demande de soumission - ${validatedData.service}`)}&body=${encodeURIComponent(`Nom: ${validatedData.name}\nEmail: ${validatedData.email}\nTéléphone: ${validatedData.phone}\nService demandé: ${validatedData.service}\n\nMessage:\n${validatedData.message}`)}`;
       window.location.href = mailtoLink;
       toast({
         title: "Merci pour votre demande!",
@@ -91,13 +91,13 @@ export const Contact = () => {
                   </div>
                 </a>
 
-                <a href="mailto:info@sdgenterprise.ca" className="flex items-center gap-4 p-4 rounded-xl hover:bg-accent/10 transition-all duration-300 border-2 border-transparent hover:border-accent group">
+                <a href="mailto:sdggazoninc@gmail.com" className="flex items-center gap-4 p-4 rounded-xl hover:bg-accent/10 transition-all duration-300 border-2 border-transparent hover:border-accent group">
                   <div className="w-14 h-14 bg-gradient-to-br from-primary to-accent rounded-2xl flex items-center justify-center shadow-lg group-hover:scale-110 transition-transform">
                     <Mail className="h-7 w-7 text-white" />
                   </div>
                   <div className="flex-1">
                     <p className="font-bold text-lg text-foreground">Courriel</p>
-                    <p className="text-lg font-bold text-accent">info@sdgenterprise.ca</p>
+                    <p className="text-lg font-bold text-accent">sdggazoninc@gmail.com</p>
                     <p className="text-xs text-muted-foreground">Réponse en moins de 24h</p>
                   </div>
                 </a>
